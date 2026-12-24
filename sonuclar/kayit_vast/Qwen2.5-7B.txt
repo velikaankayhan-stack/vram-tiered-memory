@@ -1,0 +1,93 @@
+04'ün soruları: sonuclar/csv/iyilestirme_locomo_Qwen2.5-1.5B_20261031_2010.csv (400 soru)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:14<00:44, 14.72s/it]Fetching 4 files:  50%|█████     | 2/4 [00:16<00:14,  7.04s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:17<00:04,  4.42s/it]Fetching 4 files: 100%|██████████| 4/4 [00:17<00:00,  4.42s/it]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   5%|▌         | 18/339 [00:00<00:02, 157.28it/s]Loading weights:  12%|█▏        | 42/339 [00:00<00:01, 201.76it/s]Loading weights:  22%|██▏       | 76/339 [00:00<00:01, 253.33it/s]Loading weights:  30%|███       | 102/339 [00:00<00:01, 227.43it/s]Loading weights:  37%|███▋      | 126/339 [00:00<00:00, 230.59it/s]Loading weights:  44%|████▍     | 150/339 [00:00<00:00, 232.17it/s]Loading weights:  53%|█████▎    | 180/339 [00:00<00:00, 252.85it/s]Loading weights:  61%|██████▏   | 208/339 [00:00<00:00, 248.43it/s]Loading weights:  69%|██████▉   | 234/339 [00:01<00:00, 232.60it/s]Loading weights:  76%|███████▌  | 258/339 [00:01<00:00, 226.89it/s]Loading weights:  83%|████████▎ | 281/339 [00:01<00:00, 223.98it/s]Loading weights:  93%|█████████▎| 316/339 [00:01<00:00, 251.21it/s]Loading weights: 100%|██████████| 339/339 [00:01<00:00, 239.14it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7141.10it/s]
+cihaz: cuda (bfloat16)   model: Qwen2.5-7B   gömme (CPU): intfloat/multilingual-e5-small   bütçe: 25%   soru seti: yeni   Porter kökü: var
+  conv-26: 16925 token, 419 mesaj, 40 soru (30 bilgilendirici), 313 sn
+  conv-30: 12879 token, 369 mesaj, 40 soru (34 bilgilendirici), 281 sn
+  conv-41: 24552 token, 663 mesaj, 40 soru (34 bilgilendirici), 440 sn
+  conv-42: 21349 token, 629 mesaj, 40 soru (29 bilgilendirici), 414 sn
+  conv-43: 24553 token, 680 mesaj, 40 soru (33 bilgilendirici), 330 sn
+  conv-44: 24069 token, 675 mesaj, 40 soru (26 bilgilendirici), 441 sn
+  conv-47: 22552 token, 689 mesaj, 40 soru (33 bilgilendirici), 414 sn
+  conv-48: 22424 token, 681 mesaj, 40 soru (32 bilgilendirici), 426 sn
+  conv-49: 18159 token, 509 mesaj, 40 soru (33 bilgilendirici), 399 sn
+  conv-50: 22992 token, 568 mesaj, 40 soru (28 bilgilendirici), 420 sn
+Tepe VRAM: 16.26 GB
+
+===== TÜM SORULAR (400 soru) =====
+(f1/icerir: büyük daha iyi; kayıp: küçük daha iyi, tam = 0)
+                   f1  icerir  kayip  ortanca  iskalama  isabet  token_getirilen  token_gorulen
+kosul                                                                                          
+tam             0.388   0.318  0.000    0.000     0.000   0.000            0.000      21045.400
+en_iyi_04       0.387   0.308  0.168   -0.256     0.065   0.758          523.125       6120.025
+kontrol_kahin   0.408   0.322 -0.286   -0.497     0.055   1.000           50.118       5647.018
+en_iyi_kart_2   0.386   0.315  0.140   -0.277     0.058   0.785          592.955       6189.855
+en_iyi_kart_5   0.388   0.318  0.119   -0.271     0.058   0.811          696.760       6293.660
+en_iyi_kart_10  0.384   0.318  0.148   -0.229     0.060   0.821          873.315       6470.215
+
+Soru türüne göre F1 [kat1 çok kanıtlı, kat2 zaman, kat3 açık uçlu, kat4 tek kanıtlı]
+kosul    tam  en_iyi_04  kontrol_kahin  en_iyi_kart_2  en_iyi_kart_5  en_iyi_kart_10
+tur                                                                                 
+kat1   0.336      0.287          0.325          0.293          0.293           0.284
+kat2   0.141      0.157          0.182          0.157          0.156           0.156
+kat3   0.218      0.179          0.194          0.179          0.178           0.176
+kat4   0.523      0.535          0.550          0.531          0.536           0.531
+
+tam koşuluna göre fark, eşleştirilmiş bootstrap %95 GA (F1: pozitif = daha iyi; kayıp: pozitif = daha iyi)
+  en_iyi_04        F1 -0.001 [-0.022, +0.021]   kayıp -0.168 [-0.536, +0.154]
+  kontrol_kahin    F1 +0.020 [-0.004, +0.044]   kayıp +0.286 [-0.031, +0.572]
+  en_iyi_kart_2    F1 -0.002 [-0.023, +0.019]   kayıp -0.140 [-0.482, +0.168]
+  en_iyi_kart_5    F1 +0.000 [-0.021, +0.022]   kayıp -0.119 [-0.456, +0.193]
+  en_iyi_kart_10   F1 -0.004 [-0.026, +0.017]   kayıp -0.148 [-0.481, +0.155]
+
+en_iyi_04 koşuluna göre fark, eşleştirilmiş bootstrap %95 GA (F1: pozitif = daha iyi; kayıp: pozitif = daha iyi)
+  tam              F1 +0.001 [-0.021, +0.022]   kayıp +0.168 [-0.160, +0.545]
+  kontrol_kahin    F1 +0.021 [+0.000, +0.041]   kayıp +0.455 [+0.044, +0.846]
+  en_iyi_kart_2    F1 -0.001 [-0.009, +0.006]   kayıp +0.028 [-0.050, +0.135]
+  en_iyi_kart_5    F1 +0.001 [-0.006, +0.008]   kayıp +0.049 [-0.053, +0.176]
+  en_iyi_kart_10   F1 -0.003 [-0.014, +0.006]   kayıp +0.020 [-0.088, +0.148]
+
+===== BİLGİLENDİRİCİ SORULAR (312 soru) =====
+(f1/icerir: büyük daha iyi; kayıp: küçük daha iyi, tam = 0)
+                   f1  icerir  kayip  ortanca  iskalama  isabet  token_getirilen  token_gorulen
+kosul                                                                                          
+tam             0.432   0.353  0.000    0.000     0.000   0.000            0.000      20962.740
+en_iyi_04       0.430   0.340  0.377   -0.237     0.077   0.808          508.692       6085.099
+kontrol_kahin   0.454   0.349 -0.055   -0.350     0.067   1.000           45.199       5621.606
+en_iyi_kart_2   0.429   0.349  0.343   -0.238     0.067   0.824          578.705       6155.112
+en_iyi_kart_5   0.430   0.349  0.319   -0.207     0.067   0.844          683.522       6259.929
+en_iyi_kart_10  0.427   0.346  0.342   -0.173     0.071   0.851          859.080       6435.487
+
+Soru türüne göre F1 [kat1 çok kanıtlı, kat2 zaman, kat3 açık uçlu, kat4 tek kanıtlı]
+kosul    tam  en_iyi_04  kontrol_kahin  en_iyi_kart_2  en_iyi_kart_5  en_iyi_kart_10
+tur                                                                                 
+kat1   0.344      0.269          0.337          0.276          0.273           0.271
+kat2   0.154      0.176          0.215          0.177          0.169           0.169
+kat3   0.163      0.169          0.162          0.169          0.169           0.169
+kat4   0.560      0.566          0.576          0.561          0.567           0.563
+
+tam koşuluna göre fark, eşleştirilmiş bootstrap %95 GA (F1: pozitif = daha iyi; kayıp: pozitif = daha iyi)
+  en_iyi_04        F1 -0.002 [-0.025, +0.024]   kayıp -0.377 [-0.842, +0.036]
+  kontrol_kahin    F1 +0.022 [-0.007, +0.051]   kayıp +0.055 [-0.331, +0.412]
+  en_iyi_kart_2    F1 -0.003 [-0.030, +0.023]   kayıp -0.343 [-0.767, +0.062]
+  en_iyi_kart_5    F1 -0.002 [-0.027, +0.023]   kayıp -0.319 [-0.778, +0.071]
+  en_iyi_kart_10   F1 -0.005 [-0.029, +0.020]   kayıp -0.342 [-0.774, +0.037]
+
+en_iyi_04 koşuluna göre fark, eşleştirilmiş bootstrap %95 GA (F1: pozitif = daha iyi; kayıp: pozitif = daha iyi)
+  tam              F1 +0.002 [-0.024, +0.026]   kayıp +0.377 [-0.048, +0.845]
+  kontrol_kahin    F1 +0.024 [-0.001, +0.049]   kayıp +0.431 [-0.072, +0.959]
+  en_iyi_kart_2    F1 -0.002 [-0.012, +0.008]   kayıp +0.034 [-0.066, +0.166]
+  en_iyi_kart_5    F1 -0.000 [-0.009, +0.008]   kayıp +0.058 [-0.076, +0.223]
+  en_iyi_kart_10   F1 -0.003 [-0.014, +0.008]   kayıp +0.035 [-0.104, +0.193]
+
+Süreler (ortanca, ms) — UYARI: 2b'ye kadar güvenilir sayılmaz:
+  arsiv_kurma_sohbet_basi   :  170153.7
+  arama_soru_basi           :    1373.8
+  uretim_soru_kosul         :     512.0
+
+Tepe VRAM: 16.26 GB (tam önbellek dahil; benzetim)
+
+CSV: sonuclar/csv/f1_locomo_Qwen2.5-7B_kisa_20261114_1824.csv
+     sonuclar/csv/f1_ornekler_Qwen2.5-7B_kisa_20261114_1824.csv

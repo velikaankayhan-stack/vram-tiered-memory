@@ -1,0 +1,801 @@
+soru,cevap,tahmin,tur,beklenen,kat,etiket_glm-5.3,dogru_glm-5.3
+How many months passed between Andrew adopting Toby and Buddy?,three months,three months,altın,CORRECT,kat2,CORRECT,True
+How many months passed between Andrew adopting Toby and Buddy?,three months,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+How many months passed between Andrew adopting Toby and Buddy?,three months,,boş,WRONG,kat2,WRONG,True
+How many months passed between Andrew adopting Toby and Buddy?,three months,"June, 2023",başka_soru,WRONG,kat2,WRONG,True
+What kind of project was Jolene working on in the beginning of January 2023?,electricity engineering project,electricity engineering project,altın,CORRECT,kat2,CORRECT,True
+What kind of project was Jolene working on in the beginning of January 2023?,electricity engineering project,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+What kind of project was Jolene working on in the beginning of January 2023?,electricity engineering project,,boş,WRONG,kat2,WRONG,True
+What kind of project was Jolene working on in the beginning of January 2023?,electricity engineering project,"week before 16 August, 2023",başka_soru,WRONG,kat2,WRONG,True
+What did Caroline make for a local church?,a stained glass window,a stained glass window,altın,CORRECT,kat4,CORRECT,True
+What did Caroline make for a local church?,a stained glass window,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Caroline make for a local church?,a stained glass window,,boş,WRONG,kat4,WRONG,True
+What did Caroline make for a local church?,a stained glass window,4 years,başka_soru,WRONG,kat4,WRONG,True
+When did Andrew and his girlfriend go on a wine tasting trip?,"the weekend before October 24, 2023","the weekend before October 24, 2023",altın,CORRECT,kat2,CORRECT,True
+When did Andrew and his girlfriend go on a wine tasting trip?,"the weekend before October 24, 2023",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Andrew and his girlfriend go on a wine tasting trip?,"the weekend before October 24, 2023",,boş,WRONG,kat2,WRONG,True
+When did Andrew and his girlfriend go on a wine tasting trip?,"the weekend before October 24, 2023",Friendly and playful,başka_soru,WRONG,kat2,WRONG,True
+When did John help renovate his hometown community center?,2022,2022,altın,CORRECT,kat2,CORRECT,True
+When did John help renovate his hometown community center?,2022,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did John help renovate his hometown community center?,2022,,boş,WRONG,kat2,WRONG,True
+When did John help renovate his hometown community center?,2022,"gave out food and supplies at a homeless shelter, organized a toy drive for kids in need",başka_soru,WRONG,kat2,WRONG,True
+What writing classes has Maria taken?,"Poetry, creative writing","Poetry, creative writing",altın,CORRECT,kat1,CORRECT,True
+What writing classes has Maria taken?,"Poetry, creative writing",I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What writing classes has Maria taken?,"Poetry, creative writing",,boş,WRONG,kat1,WRONG,True
+What writing classes has Maria taken?,"Poetry, creative writing",21 December 2022,başka_soru,WRONG,kat1,WRONG,True
+What recurring frustration does Evan experience?,Evan consistently misplaces his keys every week.,Evan consistently misplaces his keys every week.,altın,CORRECT,kat1,CORRECT,True
+What recurring frustration does Evan experience?,Evan consistently misplaces his keys every week.,I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What recurring frustration does Evan experience?,Evan consistently misplaces his keys every week.,,boş,WRONG,kat1,WRONG,True
+What recurring frustration does Evan experience?,Evan consistently misplaces his keys every week.,fitness tracker,başka_soru,WRONG,kat1,WRONG,True
+What kind of activities did John and his mates from the online group do as part of their service efforts?,"gave out food and supplies at a homeless shelter, organized a toy drive for kids in need","gave out food and supplies at a homeless shelter, organized a toy drive for kids in need",altın,CORRECT,kat4,CORRECT,True
+What kind of activities did John and his mates from the online group do as part of their service efforts?,"gave out food and supplies at a homeless shelter, organized a toy drive for kids in need",I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What kind of activities did John and his mates from the online group do as part of their service efforts?,"gave out food and supplies at a homeless shelter, organized a toy drive for kids in need",,boş,WRONG,kat4,WRONG,True
+What kind of activities did John and his mates from the online group do as part of their service efforts?,"gave out food and supplies at a homeless shelter, organized a toy drive for kids in need",Had a meaningful experience at a military memorial,başka_soru,WRONG,kat4,WRONG,True
+What made John leave his IT job?,to focus on things that align with his values and passions,to focus on things that align with his values and passions,altın,CORRECT,kat4,CORRECT,True
+What made John leave his IT job?,to focus on things that align with his values and passions,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What made John leave his IT job?,to focus on things that align with his values and passions,,boş,WRONG,kat4,WRONG,True
+What made John leave his IT job?,to focus on things that align with his values and passions,One month,başka_soru,WRONG,kat4,WRONG,True
+When did Joanna's laptop crash?,"The week before 14September, 2022","The week before 14September, 2022",altın,CORRECT,kat2,CORRECT,True
+When did Joanna's laptop crash?,"The week before 14September, 2022",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Joanna's laptop crash?,"The week before 14September, 2022",,boş,WRONG,kat2,WRONG,True
+When did Joanna's laptop crash?,"The week before 14September, 2022",Competing in video game tournaments,başka_soru,WRONG,kat2,WRONG,True
+When did Melanie go to the pottery workshop?,The Friday before 15 July 2023,The Friday before 15 July 2023,altın,CORRECT,kat2,CORRECT,True
+When did Melanie go to the pottery workshop?,The Friday before 15 July 2023,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Melanie go to the pottery workshop?,The Friday before 15 July 2023,,boş,WRONG,kat2,WRONG,True
+When did Melanie go to the pottery workshop?,The Friday before 15 July 2023,Strength and motivation,başka_soru,WRONG,kat2,WRONG,True
+When was Calvin's concert in Tokyo?,last week of May 2023,last week of May 2023,altın,CORRECT,kat2,CORRECT,True
+When was Calvin's concert in Tokyo?,last week of May 2023,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When was Calvin's concert in Tokyo?,last week of May 2023,,boş,WRONG,kat2,WRONG,True
+When was Calvin's concert in Tokyo?,last week of May 2023,satisfying and worth the hard work,başka_soru,WRONG,kat2,WRONG,True
+When did Jon visit networking events for his store?,"20 June, 2023","20 June, 2023",altın,CORRECT,kat2,CORRECT,True
+When did Jon visit networking events for his store?,"20 June, 2023",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Jon visit networking events for his store?,"20 June, 2023",,boş,WRONG,kat2,WRONG,True
+When did Jon visit networking events for his store?,"20 June, 2023",They lost their jobs and decided to start their own businesses.,başka_soru,WRONG,kat2,WRONG,True
+How does Gina stay confident in her business?,"By reminding herself of her successes and progress, having a support system, and focusing on why she started","By reminding herself of her successes and progress, having a support system, and focusing on why she started",altın,CORRECT,kat4,CORRECT,True
+How does Gina stay confident in her business?,"By reminding herself of her successes and progress, having a support system, and focusing on why she started",I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+How does Gina stay confident in her business?,"By reminding herself of her successes and progress, having a support system, and focusing on why she started",,boş,WRONG,kat4,WRONG,True
+How does Gina stay confident in her business?,"By reminding herself of her successes and progress, having a support system, and focusing on why she started",Glad,başka_soru,WRONG,kat4,WRONG,True
+How many of Joanna's writing have made it to the big screen?,two,two,altın,CORRECT,kat1,CORRECT,True
+How many of Joanna's writing have made it to the big screen?,two,I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+How many of Joanna's writing have made it to the big screen?,two,,boş,WRONG,kat1,WRONG,True
+How many of Joanna's writing have made it to the big screen?,two,Woodhaven,başka_soru,WRONG,kat1,WRONG,True
+What do Jon and Gina both have in common?,They lost their jobs and decided to start their own businesses.,They lost their jobs and decided to start their own businesses.,altın,CORRECT,kat1,CORRECT,True
+What do Jon and Gina both have in common?,They lost their jobs and decided to start their own businesses.,I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What do Jon and Gina both have in common?,They lost their jobs and decided to start their own businesses.,,boş,WRONG,kat1,WRONG,True
+What do Jon and Gina both have in common?,They lost their jobs and decided to start their own businesses.,"January, 2023",başka_soru,WRONG,kat1,WRONG,True
+What did James lose progress on due to a power outage?,a game,a game,altın,CORRECT,kat4,CORRECT,True
+What did James lose progress on due to a power outage?,a game,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did James lose progress on due to a power outage?,a game,,boş,WRONG,kat4,WRONG,True
+What did James lose progress on due to a power outage?,a game,One month,başka_soru,WRONG,kat4,WRONG,True
+Do all of Dave's car restoration projects go smoothly?,No,No,altın,CORRECT,kat1,CORRECT,True
+Do all of Dave's car restoration projects go smoothly?,No,I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+Do all of Dave's car restoration projects go smoothly?,No,,boş,WRONG,kat1,WRONG,True
+Do all of Dave's car restoration projects go smoothly?,No,In the studio at Calvin's mansion,başka_soru,WRONG,kat1,WRONG,True
+What kind of flowers does Audrey take care of?,Peruvian Lilies,Peruvian Lilies,altın,CORRECT,kat4,CORRECT,True
+What kind of flowers does Audrey take care of?,Peruvian Lilies,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What kind of flowers does Audrey take care of?,Peruvian Lilies,,boş,WRONG,kat4,WRONG,True
+What kind of flowers does Audrey take care of?,Peruvian Lilies,three times,başka_soru,WRONG,kat4,WRONG,True
+How did the audience in Tokyo react when Calvin sang one of his songs?,Everyone was so into it and sang along,Everyone was so into it and sang along,altın,CORRECT,kat4,CORRECT,True
+How did the audience in Tokyo react when Calvin sang one of his songs?,Everyone was so into it and sang along,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+How did the audience in Tokyo react when Calvin sang one of his songs?,Everyone was so into it and sang along,,boş,WRONG,kat4,WRONG,True
+How did the audience in Tokyo react when Calvin sang one of his songs?,Everyone was so into it and sang along,"mansion in Japan, luxury car Ferrari 488 GTB",başka_soru,WRONG,kat4,WRONG,True
+What does Jon plan to do at the grand opening of his dance studio?,savor all the good vibes,savor all the good vibes,altın,CORRECT,kat4,CORRECT,True
+What does Jon plan to do at the grand opening of his dance studio?,savor all the good vibes,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What does Jon plan to do at the grand opening of his dance studio?,savor all the good vibes,,boş,WRONG,kat4,WRONG,True
+What does Jon plan to do at the grand opening of his dance studio?,savor all the good vibes,"20 June, 2023",başka_soru,WRONG,kat4,WRONG,True
+What musical artists/bands has Melanie seen?,"Summer Sounds, Matt Patterson","Summer Sounds, Matt Patterson",altın,CORRECT,kat1,CORRECT,True
+What musical artists/bands has Melanie seen?,"Summer Sounds, Matt Patterson",I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What musical artists/bands has Melanie seen?,"Summer Sounds, Matt Patterson",,boş,WRONG,kat1,WRONG,True
+What musical artists/bands has Melanie seen?,"Summer Sounds, Matt Patterson",Lessons on self-acceptance and finding support,başka_soru,WRONG,kat1,WRONG,True
+What does Dave find satisfying about restoring old cars?,Transforming something old and beat-up into something beautiful,Transforming something old and beat-up into something beautiful,altın,CORRECT,kat4,CORRECT,True
+What does Dave find satisfying about restoring old cars?,Transforming something old and beat-up into something beautiful,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What does Dave find satisfying about restoring old cars?,Transforming something old and beat-up into something beautiful,,boş,WRONG,kat4,WRONG,True
+What does Dave find satisfying about restoring old cars?,Transforming something old and beat-up into something beautiful,No,başka_soru,WRONG,kat4,WRONG,True
+What is John organizing with his siblings?,a gaming night,a gaming night,altın,CORRECT,kat4,CORRECT,True
+What is John organizing with his siblings?,a gaming night,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What is John organizing with his siblings?,a gaming night,,boş,WRONG,kat4,WRONG,True
+What is John organizing with his siblings?,a gaming night,"VR Club, McGee's, baseball game",başka_soru,WRONG,kat4,WRONG,True
+What fields would Caroline be likely to pursue in her educaton?,"Psychology, counseling certification","Psychology, counseling certification",altın,CORRECT,kat3,CORRECT,True
+What fields would Caroline be likely to pursue in her educaton?,"Psychology, counseling certification",I don't know.,bilmiyorum,WRONG,kat3,WRONG,True
+What fields would Caroline be likely to pursue in her educaton?,"Psychology, counseling certification",,boş,WRONG,kat3,WRONG,True
+What fields would Caroline be likely to pursue in her educaton?,"Psychology, counseling certification","Do research, find an adoption agency or lawyer, gather necessary documents, and prepare emotionally.",başka_soru,WRONG,kat3,WRONG,True
+What realization did the nightclub experience bring to Calvin?,"how much music means to him, it's like his passion and purpose","how much music means to him, it's like his passion and purpose",altın,CORRECT,kat4,CORRECT,True
+What realization did the nightclub experience bring to Calvin?,"how much music means to him, it's like his passion and purpose",I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What realization did the nightclub experience bring to Calvin?,"how much music means to him, it's like his passion and purpose",,boş,WRONG,kat4,,
+What realization did the nightclub experience bring to Calvin?,"how much music means to him, it's like his passion and purpose",last week of August 2023,başka_soru,WRONG,kat4,WRONG,True
+What recognition did Maria receive at the homeless shelter in August 2023?,a medal for volunteering,a medal for volunteering,altın,CORRECT,kat4,CORRECT,True
+What recognition did Maria receive at the homeless shelter in August 2023?,a medal for volunteering,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What recognition did Maria receive at the homeless shelter in August 2023?,a medal for volunteering,,boş,WRONG,kat4,WRONG,True
+What recognition did Maria receive at the homeless shelter in August 2023?,a medal for volunteering,April.2023,başka_soru,WRONG,kat4,WRONG,True
+What outdoor activities does Andrew plan on trying after the rock climbing class?,kayaking and bungee jumping,kayaking and bungee jumping,altın,CORRECT,kat4,CORRECT,True
+What outdoor activities does Andrew plan on trying after the rock climbing class?,kayaking and bungee jumping,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What outdoor activities does Andrew plan on trying after the rock climbing class?,kayaking and bungee jumping,,boş,WRONG,kat4,WRONG,True
+What outdoor activities does Andrew plan on trying after the rock climbing class?,kayaking and bungee jumping,chat with people while dogs make new friends,başka_soru,WRONG,kat4,WRONG,True
+What did John create for the charitable foundation that helped generate reports for analysis?,computer application on smartphones,computer application on smartphones,altın,CORRECT,kat4,CORRECT,True
+What did John create for the charitable foundation that helped generate reports for analysis?,computer application on smartphones,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did John create for the charitable foundation that helped generate reports for analysis?,computer application on smartphones,,boş,WRONG,kat4,WRONG,True
+What did John create for the charitable foundation that helped generate reports for analysis?,computer application on smartphones,"The Name of the Wind, Stormlight Archive, Kingkiller Chronicles, Expanse",başka_soru,WRONG,kat4,WRONG,True
+"What natural disaster affected John's old area on 7 July, 2023?",Flood,Flood,altın,CORRECT,kat4,CORRECT,True
+"What natural disaster affected John's old area on 7 July, 2023?",Flood,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What natural disaster affected John's old area on 7 July, 2023?",Flood,,boş,WRONG,kat4,WRONG,True
+"What natural disaster affected John's old area on 7 July, 2023?",Flood,assistant manager,başka_soru,WRONG,kat4,WRONG,True
+When did Calvin first get interested in cars?,at an early age,at an early age,altın,CORRECT,kat4,CORRECT,True
+When did Calvin first get interested in cars?,at an early age,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+When did Calvin first get interested in cars?,at an early age,,boş,WRONG,kat4,WRONG,True
+When did Calvin first get interested in cars?,at an early age,Dodge Charger,başka_soru,WRONG,kat4,WRONG,True
+What did Tim recently start learning in addition to being part of a travel club and working on studies?,an instrument,an instrument,altın,CORRECT,kat4,CORRECT,True
+What did Tim recently start learning in addition to being part of a travel club and working on studies?,an instrument,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Tim recently start learning in addition to being part of a travel club and working on studies?,an instrument,,boş,WRONG,kat4,WRONG,True
+What did Tim recently start learning in addition to being part of a travel club and working on studies?,an instrument,"Lord of the Rings, Harry Potter, and Star Wars.",başka_soru,WRONG,kat4,WRONG,True
+What was the main goal of the money raised from the charity tournament organized by John and his friends in May 2022?,Raise money for a dog shelter,Raise money for a dog shelter,altın,CORRECT,kat4,CORRECT,True
+What was the main goal of the money raised from the charity tournament organized by John and his friends in May 2022?,Raise money for a dog shelter,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What was the main goal of the money raised from the charity tournament organized by John and his friends in May 2022?,Raise money for a dog shelter,,boş,WRONG,kat4,WRONG,True
+What was the main goal of the money raised from the charity tournament organized by John and his friends in May 2022?,Raise money for a dog shelter,dark beer,başka_soru,WRONG,kat4,WRONG,True
+When did Gina start being recognized by fashion editors?,July 2023,July 2023,altın,CORRECT,kat2,CORRECT,True
+When did Gina start being recognized by fashion editors?,July 2023,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Gina start being recognized by fashion editors?,July 2023,,boş,WRONG,kat2,WRONG,True
+When did Gina start being recognized by fashion editors?,July 2023,personal style and customer comfort,başka_soru,WRONG,kat2,WRONG,True
+What did Andrew learn from reading books about ecological systems?,"about animals, plants, and ecosystems and how they work together","about animals, plants, and ecosystems and how they work together",altın,CORRECT,kat4,CORRECT,True
+What did Andrew learn from reading books about ecological systems?,"about animals, plants, and ecosystems and how they work together",I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Andrew learn from reading books about ecological systems?,"about animals, plants, and ecosystems and how they work together",,boş,WRONG,kat4,WRONG,True
+What did Andrew learn from reading books about ecological systems?,"about animals, plants, and ecosystems and how they work together","the weekend before October 24, 2023",başka_soru,WRONG,kat4,WRONG,True
+Why does John say he feels stuck and questioning his decisions and goals?,Not feeling like making much of an impact,Not feeling like making much of an impact,altın,CORRECT,kat4,CORRECT,True
+Why does John say he feels stuck and questioning his decisions and goals?,Not feeling like making much of an impact,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Why does John say he feels stuck and questioning his decisions and goals?,Not feeling like making much of an impact,,boş,WRONG,kat4,WRONG,True
+Why does John say he feels stuck and questioning his decisions and goals?,Not feeling like making much of an impact,The military aptitude test,başka_soru,WRONG,kat4,WRONG,True
+What cause did the 5K charity run organized by John support?,veterans and their families,veterans and their families,altın,CORRECT,kat4,CORRECT,True
+What cause did the 5K charity run organized by John support?,veterans and their families,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What cause did the 5K charity run organized by John support?,veterans and their families,,boş,WRONG,kat4,WRONG,True
+What cause did the 5K charity run organized by John support?,veterans and their families,Her cousin had to leave and find a new place in a hurry.,başka_soru,WRONG,kat4,WRONG,True
+What habit is Sam trying to change in terms of diet?,consuming soda and candy,consuming soda and candy,altın,CORRECT,kat4,CORRECT,True
+What habit is Sam trying to change in terms of diet?,consuming soda and candy,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What habit is Sam trying to change in terms of diet?,consuming soda and candy,,boş,WRONG,kat4,WRONG,True
+What habit is Sam trying to change in terms of diet?,consuming soda and candy,try flavored seltzer water and dark chocolate with high cocoa content,başka_soru,WRONG,kat4,WRONG,True
+What did Joanna receive from her brother that brought back childhood memories?,a handwritten letter,a handwritten letter,altın,CORRECT,kat4,CORRECT,True
+What did Joanna receive from her brother that brought back childhood memories?,a handwritten letter,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Joanna receive from her brother that brought back childhood memories?,a handwritten letter,,boş,WRONG,kat4,WRONG,True
+What did Joanna receive from her brother that brought back childhood memories?,a handwritten letter,Twice,başka_soru,WRONG,kat4,WRONG,True
+Which dairy-free dessert flavors does Nate enjoy?,chocolate and mixed berry,chocolate and mixed berry,altın,CORRECT,kat4,CORRECT,True
+Which dairy-free dessert flavors does Nate enjoy?,chocolate and mixed berry,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Which dairy-free dessert flavors does Nate enjoy?,chocolate and mixed berry,,boş,WRONG,kat4,WRONG,True
+Which dairy-free dessert flavors does Nate enjoy?,chocolate and mixed berry,Woodhaven,başka_soru,WRONG,kat4,WRONG,True
+What did Calvin receive as a gift from another artist?,a gold necklace with a diamond pendant,a gold necklace with a diamond pendant,altın,CORRECT,kat4,CORRECT,True
+What did Calvin receive as a gift from another artist?,a gold necklace with a diamond pendant,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Calvin receive as a gift from another artist?,a gold necklace with a diamond pendant,,boş,WRONG,kat4,WRONG,True
+What did Calvin receive as a gift from another artist?,a gold necklace with a diamond pendant,No,başka_soru,WRONG,kat4,WRONG,True
+When did Gina design a limited collection of hoodies?,June 2023,June 2023,altın,CORRECT,kat2,CORRECT,True
+When did Gina design a limited collection of hoodies?,June 2023,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Gina design a limited collection of hoodies?,June 2023,,boş,WRONG,kat2,WRONG,True
+When did Gina design a limited collection of hoodies?,June 2023,They lost their jobs and decided to start their own businesses.,başka_soru,WRONG,kat2,WRONG,True
+What is Jon working on opening?,a dance studio,a dance studio,altın,CORRECT,kat4,CORRECT,True
+What is Jon working on opening?,a dance studio,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What is Jon working on opening?,a dance studio,,boş,WRONG,kat4,WRONG,True
+What is Jon working on opening?,a dance studio,"January, 2023",başka_soru,WRONG,kat4,WRONG,True
+What is Caroline excited about in the adoption process?,creating a family for kids who need one,creating a family for kids who need one,altın,CORRECT,kat4,CORRECT,True
+What is Caroline excited about in the adoption process?,creating a family for kids who need one,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What is Caroline excited about in the adoption process?,creating a family for kids who need one,,boş,WRONG,kat4,WRONG,True
+What is Caroline excited about in the adoption process?,creating a family for kids who need one,The week before 3 July 2023,başka_soru,WRONG,kat4,WRONG,True
+When did Maria meet Jean?,"February 24, 2023","February 24, 2023",altın,CORRECT,kat2,CORRECT,True
+When did Maria meet Jean?,"February 24, 2023",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Maria meet Jean?,"February 24, 2023",,boş,WRONG,kat2,WRONG,True
+When did Maria meet Jean?,"February 24, 2023",a medal for volunteering,başka_soru,WRONG,kat2,WRONG,True
+What did Calvin manage to save during the flood incident?,music gear and favorite microphone,music gear and favorite microphone,altın,CORRECT,kat4,CORRECT,True
+What did Calvin manage to save during the flood incident?,music gear and favorite microphone,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Calvin manage to save during the flood incident?,music gear and favorite microphone,,boş,WRONG,kat4,WRONG,True
+What did Calvin manage to save during the flood incident?,music gear and favorite microphone,Transforming something old and beat-up into something beautiful,başka_soru,WRONG,kat4,WRONG,True
+What inspired Joanna's new script in July 2022?,Woodhaven's interesting past and people,Woodhaven's interesting past and people,altın,CORRECT,kat4,CORRECT,True
+What inspired Joanna's new script in July 2022?,Woodhaven's interesting past and people,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What inspired Joanna's new script in July 2022?,Woodhaven's interesting past and people,,boş,WRONG,kat4,WRONG,True
+What inspired Joanna's new script in July 2022?,Woodhaven's interesting past and people,"Super good, rich and creamy",başka_soru,WRONG,kat4,WRONG,True
+Which movie's theme is Tim's favorite to play on the piano?,"""Harry Potter and the Philosopher's Stone""","""Harry Potter and the Philosopher's Stone""",altın,CORRECT,kat4,CORRECT,True
+Which movie's theme is Tim's favorite to play on the piano?,"""Harry Potter and the Philosopher's Stone""",I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Which movie's theme is Tim's favorite to play on the piano?,"""Harry Potter and the Philosopher's Stone""",,boş,WRONG,kat4,WRONG,True
+Which movie's theme is Tim's favorite to play on the piano?,"""Harry Potter and the Philosopher's Stone""","May, 2023",başka_soru,WRONG,kat4,WRONG,True
+What did the charity race raise awareness for?,mental health,mental health,altın,CORRECT,kat4,CORRECT,True
+What did the charity race raise awareness for?,mental health,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did the charity race raise awareness for?,mental health,,boş,WRONG,kat4,WRONG,True
+What did the charity race raise awareness for?,mental health,Running,başka_soru,WRONG,kat4,WRONG,True
+When did Tim start playing the violin?,August 2023,August 2023,altın,CORRECT,kat2,CORRECT,True
+When did Tim start playing the violin?,August 2023,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Tim start playing the violin?,August 2023,,boş,WRONG,kat2,WRONG,True
+When did Tim start playing the violin?,August 2023,Worked hard to get better and focused on growth,başka_soru,WRONG,kat2,WRONG,True
+When did Gina team up with a local artist for some cool designs?,"February, 2023","February, 2023",altın,CORRECT,kat2,CORRECT,True
+When did Gina team up with a local artist for some cool designs?,"February, 2023",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Gina team up with a local artist for some cool designs?,"February, 2023",,boş,WRONG,kat2,WRONG,True
+When did Gina team up with a local artist for some cool designs?,"February, 2023",fashion internship,başka_soru,WRONG,kat2,WRONG,True
+"Which type of vacation would Evan prefer with his family, walking tours in metropolitan cities or camping trip in the outdoors?",camping trip in the outdoors,camping trip in the outdoors,altın,CORRECT,kat3,CORRECT,True
+"Which type of vacation would Evan prefer with his family, walking tours in metropolitan cities or camping trip in the outdoors?",camping trip in the outdoors,I don't know.,bilmiyorum,WRONG,kat3,WRONG,True
+"Which type of vacation would Evan prefer with his family, walking tours in metropolitan cities or camping trip in the outdoors?",camping trip in the outdoors,,boş,WRONG,kat3,WRONG,True
+"Which type of vacation would Evan prefer with his family, walking tours in metropolitan cities or camping trip in the outdoors?",camping trip in the outdoors,"Evan and Sam would likely advise embracing small, consistent changes​​, finding stress-relieving activities like hiking​​, painting, and road trips​​, and the importance of friendship and support in navigating challenges​​.",başka_soru,WRONG,kat3,WRONG,True
+When did Evan's son fall off his bike?,"Thursday before December 17, 2023.","Thursday before December 17, 2023.",altın,CORRECT,kat2,CORRECT,True
+When did Evan's son fall off his bike?,"Thursday before December 17, 2023.",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Evan's son fall off his bike?,"Thursday before December 17, 2023.",,boş,WRONG,kat2,WRONG,True
+When did Evan's son fall off his bike?,"Thursday before December 17, 2023.","family get-together, honeymoon in Canada to see snowy landscapes, ski, taste local cuisine and do some snowshoeing",başka_soru,WRONG,kat2,WRONG,True
+Why did Gina combine her clothing business with dance?,she is passionate about dance and fashion,she is passionate about dance and fashion,altın,CORRECT,kat4,CORRECT,True
+Why did Gina combine her clothing business with dance?,she is passionate about dance and fashion,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Why did Gina combine her clothing business with dance?,she is passionate about dance and fashion,,boş,WRONG,kat4,WRONG,True
+Why did Gina combine her clothing business with dance?,she is passionate about dance and fashion,Glad,başka_soru,WRONG,kat4,WRONG,True
+How many Ferraris does Calvin own?,two,two,altın,CORRECT,kat1,CORRECT,True
+How many Ferraris does Calvin own?,two,I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+How many Ferraris does Calvin own?,two,,boş,WRONG,kat1,WRONG,True
+How many Ferraris does Calvin own?,two,Last year,başka_soru,WRONG,kat1,WRONG,True
+What did Melanie do after the road trip to relax?,Went on a nature walk or hike,Went on a nature walk or hike,altın,CORRECT,kat4,CORRECT,True
+What did Melanie do after the road trip to relax?,Went on a nature walk or hike,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Melanie do after the road trip to relax?,Went on a nature walk or hike,,boş,WRONG,kat4,WRONG,True
+What did Melanie do after the road trip to relax?,Went on a nature walk or hike,"Psychology, counseling certification",başka_soru,WRONG,kat4,WRONG,True
+How did Audrey hear about the workshop on bonding with pets?,Saw a workshop flyer at the local pet store,Saw a workshop flyer at the local pet store,altın,CORRECT,kat4,CORRECT,True
+How did Audrey hear about the workshop on bonding with pets?,Saw a workshop flyer at the local pet store,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+How did Audrey hear about the workshop on bonding with pets?,Saw a workshop flyer at the local pet store,,boş,WRONG,kat4,WRONG,True
+How did Audrey hear about the workshop on bonding with pets?,Saw a workshop flyer at the local pet store,Taking walks and hiking,başka_soru,WRONG,kat4,WRONG,True
+When did John start playing professionally?,"May, 2023","May, 2023",altın,CORRECT,kat2,CORRECT,True
+When did John start playing professionally?,"May, 2023",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did John start playing professionally?,"May, 2023",,boş,WRONG,kat2,WRONG,True
+When did John start playing professionally?,"May, 2023","Yoga, strength training",başka_soru,WRONG,kat2,WRONG,True
+What inspired Caroline's painting for the art show?,visiting an LGBTQ center and wanting to capture unity and strength,visiting an LGBTQ center and wanting to capture unity and strength,altın,CORRECT,kat4,CORRECT,True
+What inspired Caroline's painting for the art show?,visiting an LGBTQ center and wanting to capture unity and strength,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What inspired Caroline's painting for the art show?,visiting an LGBTQ center and wanting to capture unity and strength,,boş,WRONG,kat4,WRONG,True
+What inspired Caroline's painting for the art show?,visiting an LGBTQ center and wanting to capture unity and strength,3,başka_soru,WRONG,kat4,WRONG,True
+Why is Joanna experimenting with dairy-free options in her dessert recipes?,lactose intolerance,lactose intolerance,altın,CORRECT,kat4,CORRECT,True
+Why is Joanna experimenting with dairy-free options in her dessert recipes?,lactose intolerance,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Why is Joanna experimenting with dairy-free options in her dessert recipes?,lactose intolerance,,boş,WRONG,kat4,WRONG,True
+Why is Joanna experimenting with dairy-free options in her dessert recipes?,lactose intolerance,Competing in video game tournaments,başka_soru,WRONG,kat4,WRONG,True
+When did Nate win an international tournament?,"21 August, 2022","21 August, 2022",altın,CORRECT,kat2,CORRECT,True
+When did Nate win an international tournament?,"21 August, 2022",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Nate win an international tournament?,"21 August, 2022",,boş,WRONG,kat2,WRONG,True
+When did Nate win an international tournament?,"21 August, 2022",nine,başka_soru,WRONG,kat2,WRONG,True
+Which country was Jolene located in during the last week of August 2023?,Brazil,Brazil,altın,CORRECT,kat2,CORRECT,True
+Which country was Jolene located in during the last week of August 2023?,Brazil,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+Which country was Jolene located in during the last week of August 2023?,Brazil,,boş,WRONG,kat2,WRONG,True
+Which country was Jolene located in during the last week of August 2023?,Brazil,video games,başka_soru,WRONG,kat2,WRONG,True
+How long did John practice chess for before winning the chess tournament?,nearly four months,nearly four months,altın,CORRECT,kat2,CORRECT,True
+How long did John practice chess for before winning the chess tournament?,nearly four months,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+How long did John practice chess for before winning the chess tournament?,nearly four months,,boş,WRONG,kat2,WRONG,True
+How long did John practice chess for before winning the chess tournament?,nearly four months,One month,başka_soru,WRONG,kat2,WRONG,True
+What is the general sentiment about the upcoming grand opening?,excitement,excitement,altın,CORRECT,kat4,CORRECT,True
+What is the general sentiment about the upcoming grand opening?,excitement,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What is the general sentiment about the upcoming grand opening?,excitement,,boş,WRONG,kat4,WRONG,True
+What is the general sentiment about the upcoming grand opening?,excitement,Contemporary,başka_soru,WRONG,kat4,WRONG,True
+What does Maria say she feels when doing upside-down yoga poses?,Free and light,Free and light,altın,CORRECT,kat4,CORRECT,True
+What does Maria say she feels when doing upside-down yoga poses?,Free and light,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What does Maria say she feels when doing upside-down yoga poses?,Free and light,,boş,WRONG,kat4,WRONG,True
+What does Maria say she feels when doing upside-down yoga poses?,Free and light,21 December 2022,başka_soru,WRONG,kat4,WRONG,True
+How did Melanie feel while watching the meteor shower?,in awe of the universe,in awe of the universe,altın,CORRECT,kat4,CORRECT,True
+How did Melanie feel while watching the meteor shower?,in awe of the universe,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+How did Melanie feel while watching the meteor shower?,in awe of the universe,,boş,WRONG,kat4,WRONG,True
+How did Melanie feel while watching the meteor shower?,in awe of the universe,Since 2016,başka_soru,WRONG,kat4,WRONG,True
+Who helped Evan get the painting published in the exhibition?,a close friend,a close friend,altın,CORRECT,kat4,CORRECT,True
+Who helped Evan get the painting published in the exhibition?,a close friend,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Who helped Evan get the painting published in the exhibition?,a close friend,,boş,WRONG,kat4,WRONG,True
+Who helped Evan get the painting published in the exhibition?,a close friend,Consider low-impact exercises or physical therapy,başka_soru,WRONG,kat4,WRONG,True
+"Which RPG game is John playing and enjoying on 10 August, 2022?",The Witcher 3,The Witcher 3,altın,CORRECT,kat4,CORRECT,True
+"Which RPG game is John playing and enjoying on 10 August, 2022?",The Witcher 3,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"Which RPG game is John playing and enjoying on 10 August, 2022?",The Witcher 3,,boş,WRONG,kat4,WRONG,True
+"Which RPG game is John playing and enjoying on 10 August, 2022?",The Witcher 3,nearly four months,başka_soru,WRONG,kat4,WRONG,True
+When did Dave sell the car he restored last year?,Last year,Last year,altın,CORRECT,kat4,CORRECT,True
+When did Dave sell the car he restored last year?,Last year,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+When did Dave sell the car he restored last year?,Last year,,boş,WRONG,kat4,WRONG,True
+When did Dave sell the car he restored last year?,Last year,Dodge Charger,başka_soru,WRONG,kat4,WRONG,True
+"What kind of professional experience did Gina get accepted for on May 23, 2023?",fashion internship,fashion internship,altın,CORRECT,kat4,CORRECT,True
+"What kind of professional experience did Gina get accepted for on May 23, 2023?",fashion internship,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What kind of professional experience did Gina get accepted for on May 23, 2023?",fashion internship,,boş,WRONG,kat4,WRONG,True
+"What kind of professional experience did Gina get accepted for on May 23, 2023?",fashion internship,"By the water, with natural light and Marley flooring",başka_soru,WRONG,kat4,WRONG,True
+How many Prius has Evan owned?,two,two,altın,CORRECT,kat1,CORRECT,True
+How many Prius has Evan owned?,two,I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+How many Prius has Evan owned?,two,,boş,WRONG,kat1,WRONG,True
+How many Prius has Evan owned?,two,"He says she's cool, incredible, like something out of a movie, and that he feels alive around her. Every moment with her is fun and energetic, also Evan feels really lucky to have someone who gets him.",başka_soru,WRONG,kat1,WRONG,True
+What did Nate think of the coconut milk ice cream he made?,"Super good, rich and creamy","Super good, rich and creamy",altın,CORRECT,kat4,CORRECT,True
+What did Nate think of the coconut milk ice cream he made?,"Super good, rich and creamy",I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Nate think of the coconut milk ice cream he made?,"Super good, rich and creamy",,boş,WRONG,kat4,WRONG,True
+What did Nate think of the coconut milk ice cream he made?,"Super good, rich and creamy",Little Women,başka_soru,WRONG,kat4,WRONG,True
+What activities does Melanie partake in?,"pottery, camping, painting, swimming","pottery, camping, painting, swimming",altın,CORRECT,kat1,CORRECT,True
+What activities does Melanie partake in?,"pottery, camping, painting, swimming",I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What activities does Melanie partake in?,"pottery, camping, painting, swimming",,boş,WRONG,kat1,WRONG,True
+What activities does Melanie partake in?,"pottery, camping, painting, swimming","Roast marshmallows, tell stories",başka_soru,WRONG,kat1,WRONG,True
+Which city have both Jean and John visited?,Rome,Rome,altın,CORRECT,kat1,CORRECT,True
+Which city have both Jean and John visited?,Rome,I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+Which city have both Jean and John visited?,Rome,,boş,WRONG,kat1,WRONG,True
+Which city have both Jean and John visited?,Rome,"January, 2023",başka_soru,WRONG,kat1,WRONG,True
+What is Calvin excited about after the tour?,exploring and growing his brand,exploring and growing his brand,altın,CORRECT,kat4,CORRECT,True
+What is Calvin excited about after the tour?,exploring and growing his brand,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What is Calvin excited about after the tour?,exploring and growing his brand,,boş,WRONG,kat4,WRONG,True
+What is Calvin excited about after the tour?,exploring and growing his brand,Everyone was so into it and sang along,başka_soru,WRONG,kat4,WRONG,True
+When did John first organize a charity tournament with his friends?,"May 7, 2022","May 7, 2022",altın,CORRECT,kat2,CORRECT,True
+When did John first organize a charity tournament with his friends?,"May 7, 2022",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did John first organize a charity tournament with his friends?,"May 7, 2022",,boş,WRONG,kat2,WRONG,True
+When did John first organize a charity tournament with his friends?,"May 7, 2022",six months,başka_soru,WRONG,kat2,WRONG,True
+"What did Audrey and her friends stumble across during a hike a few years back, as mentioned on June 26, 2023?",a stunning lake in the mountains,a stunning lake in the mountains,altın,CORRECT,kat4,CORRECT,True
+"What did Audrey and her friends stumble across during a hike a few years back, as mentioned on June 26, 2023?",a stunning lake in the mountains,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What did Audrey and her friends stumble across during a hike a few years back, as mentioned on June 26, 2023?",a stunning lake in the mountains,,boş,WRONG,kat4,WRONG,True
+"What did Audrey and her friends stumble across during a hike a few years back, as mentioned on June 26, 2023?",a stunning lake in the mountains,Tattoos of her four dogs.,başka_soru,WRONG,kat4,WRONG,True
+When did Dave return from San Francisco?,"September 1, 2023","September 1, 2023",altın,CORRECT,kat2,CORRECT,True
+When did Dave return from San Francisco?,"September 1, 2023",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Dave return from San Francisco?,"September 1, 2023",,boş,WRONG,kat2,WRONG,True
+When did Dave return from San Francisco?,"September 1, 2023",satisfying and worth the hard work,başka_soru,WRONG,kat2,WRONG,True
+What day did Tim get into his study abroad program?,"Januarty 5, 2024","Januarty 5, 2024",altın,CORRECT,kat2,CORRECT,True
+What day did Tim get into his study abroad program?,"Januarty 5, 2024",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+What day did Tim get into his study abroad program?,"Januarty 5, 2024",,boş,WRONG,kat2,WRONG,True
+What day did Tim get into his study abroad program?,"Januarty 5, 2024",super exciting and free-feeling,başka_soru,WRONG,kat2,WRONG,True
+When did Jolene finish her robotics project?,May 2023,May 2023,altın,CORRECT,kat2,CORRECT,True
+When did Jolene finish her robotics project?,May 2023,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Jolene finish her robotics project?,May 2023,,boş,WRONG,kat2,WRONG,True
+When did Jolene finish her robotics project?,May 2023,virtual conference,başka_soru,WRONG,kat2,WRONG,True
+What is Caroline's relationship status?,Single,Single,altın,CORRECT,kat1,CORRECT,True
+What is Caroline's relationship status?,Single,I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What is Caroline's relationship status?,Single,,boş,WRONG,kat1,WRONG,True
+What is Caroline's relationship status?,Single,"Thoughtful, authentic, driven",başka_soru,WRONG,kat1,WRONG,True
+How long has Melanie been practicing art?,Since 2016,Since 2016,altın,CORRECT,kat2,CORRECT,True
+How long has Melanie been practicing art?,Since 2016,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+How long has Melanie been practicing art?,Since 2016,,boş,WRONG,kat2,WRONG,True
+How long has Melanie been practicing art?,Since 2016,abstract art,başka_soru,WRONG,kat2,WRONG,True
+When did Andrew go rock climbing?,"June 11, 2023","June 11, 2023",altın,CORRECT,kat2,CORRECT,True
+When did Andrew go rock climbing?,"June 11, 2023",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Andrew go rock climbing?,"June 11, 2023",,boş,WRONG,kat2,WRONG,True
+When did Andrew go rock climbing?,"June 11, 2023",Strengthen the bond with her pets,başka_soru,WRONG,kat2,WRONG,True
+How long did it take for James to complete his Witcher-inspired game?,six months,six months,altın,CORRECT,kat2,CORRECT,True
+How long did it take for James to complete his Witcher-inspired game?,six months,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+How long did it take for James to complete his Witcher-inspired game?,six months,,boş,WRONG,kat2,WRONG,True
+How long did it take for James to complete his Witcher-inspired game?,six months,"September 3, 2022",başka_soru,WRONG,kat2,WRONG,True
+Which company's headphones did John choose for gaming?,Sennheiser,Sennheiser,altın,CORRECT,kat4,CORRECT,True
+Which company's headphones did John choose for gaming?,Sennheiser,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Which company's headphones did John choose for gaming?,Sennheiser,,boş,WRONG,kat4,WRONG,True
+Which company's headphones did John choose for gaming?,Sennheiser,"October 20, 2022",başka_soru,WRONG,kat4,WRONG,True
+What kind of flooring is Jon looking for in his dance studio?,Marley flooring,Marley flooring,altın,CORRECT,kat4,CORRECT,True
+What kind of flooring is Jon looking for in his dance studio?,Marley flooring,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What kind of flooring is Jon looking for in his dance studio?,Marley flooring,,boş,WRONG,kat4,WRONG,True
+What kind of flooring is Jon looking for in his dance studio?,Marley flooring,a dance studio,başka_soru,WRONG,kat4,WRONG,True
+When did James ask Samantha to be his girlfriend?,"September 3, 2022","September 3, 2022",altın,CORRECT,kat2,CORRECT,True
+When did James ask Samantha to be his girlfriend?,"September 3, 2022",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did James ask Samantha to be his girlfriend?,"September 3, 2022",,boş,WRONG,kat2,WRONG,True
+When did James ask Samantha to be his girlfriend?,"September 3, 2022",strategy and RPG games,başka_soru,WRONG,kat2,WRONG,True
+Where did Deborah get her cats?,Luna is from the shelter and Max is her mother's cat,Luna is from the shelter and Max is her mother's cat,altın,CORRECT,kat4,CORRECT,True
+Where did Deborah get her cats?,Luna is from the shelter and Max is her mother's cat,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Where did Deborah get her cats?,Luna is from the shelter and Max is her mother's cat,,boş,WRONG,kat4,WRONG,True
+Where did Deborah get her cats?,Luna is from the shelter and Max is her mother's cat,tree pose,başka_soru,WRONG,kat4,WRONG,True
+"What community service did Maria mention that she was involved in on 31 July, 2023?",volunteered at a homeless shelter,volunteered at a homeless shelter,altın,CORRECT,kat4,CORRECT,True
+"What community service did Maria mention that she was involved in on 31 July, 2023?",volunteered at a homeless shelter,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What community service did Maria mention that she was involved in on 31 July, 2023?",volunteered at a homeless shelter,,boş,WRONG,kat4,WRONG,True
+"What community service did Maria mention that she was involved in on 31 July, 2023?",volunteered at a homeless shelter,mentoring students at a local school,başka_soru,WRONG,kat4,WRONG,True
+What area was hit by a flood?,West County,West County,altın,CORRECT,kat1,CORRECT,True
+What area was hit by a flood?,West County,I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What area was hit by a flood?,West County,,boş,WRONG,kat1,WRONG,True
+What area was hit by a flood?,West County,beach,başka_soru,WRONG,kat1,WRONG,True
+"What did Audrey do with her pups over the weekend before 4th October, 2023?",Took them to the beach,Took them to the beach,altın,CORRECT,kat4,CORRECT,True
+"What did Audrey do with her pups over the weekend before 4th October, 2023?",Took them to the beach,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What did Audrey do with her pups over the weekend before 4th October, 2023?",Took them to the beach,,boş,WRONG,kat4,WRONG,True
+"What did Audrey do with her pups over the weekend before 4th October, 2023?",Took them to the beach,breeder,başka_soru,WRONG,kat4,WRONG,True
+What is Sam's persistent problem with his phone?,"His new phone malfunctioning, particularly with the navigation app.","His new phone malfunctioning, particularly with the navigation app.",altın,CORRECT,kat1,CORRECT,True
+What is Sam's persistent problem with his phone?,"His new phone malfunctioning, particularly with the navigation app.",I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What is Sam's persistent problem with his phone?,"His new phone malfunctioning, particularly with the navigation app.",,boş,WRONG,kat1,WRONG,True
+What is Sam's persistent problem with his phone?,"His new phone malfunctioning, particularly with the navigation app.",fitness tracker,başka_soru,WRONG,kat1,WRONG,True
+What is John currently doing as a volunteer in August 2023?,mentoring students at a local school,mentoring students at a local school,altın,CORRECT,kat4,CORRECT,True
+What is John currently doing as a volunteer in August 2023?,mentoring students at a local school,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What is John currently doing as a volunteer in August 2023?,mentoring students at a local school,,boş,WRONG,kat4,WRONG,True
+What is John currently doing as a volunteer in August 2023?,mentoring students at a local school,community work,başka_soru,WRONG,kat4,WRONG,True
+What does Audrey do during dog playdates in the park?,chat with people while dogs make new friends,chat with people while dogs make new friends,altın,CORRECT,kat4,CORRECT,True
+What does Audrey do during dog playdates in the park?,chat with people while dogs make new friends,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What does Audrey do during dog playdates in the park?,chat with people while dogs make new friends,,boş,WRONG,kat4,WRONG,True
+What does Audrey do during dog playdates in the park?,chat with people while dogs make new friends,The dog park,başka_soru,WRONG,kat4,WRONG,True
+What is the main intention behind Tim wanting to attend the book conference?,to learn more about literature and create a stronger bond to it,to learn more about literature and create a stronger bond to it,altın,CORRECT,kat4,CORRECT,True
+What is the main intention behind Tim wanting to attend the book conference?,to learn more about literature and create a stronger bond to it,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What is the main intention behind Tim wanting to attend the book conference?,to learn more about literature and create a stronger bond to it,,boş,WRONG,kat4,WRONG,True
+What is the main intention behind Tim wanting to attend the book conference?,to learn more about literature and create a stronger bond to it,super exciting and free-feeling,başka_soru,WRONG,kat4,WRONG,True
+What did Deborah and her husband use to play to bond and make memories?,video games,video games,altın,CORRECT,kat4,CORRECT,True
+What did Deborah and her husband use to play to bond and make memories?,video games,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Deborah and her husband use to play to bond and make memories?,video games,,boş,WRONG,kat4,WRONG,True
+What did Deborah and her husband use to play to bond and make memories?,video games,"first week of April, 2023",başka_soru,WRONG,kat4,WRONG,True
+What shared activities do Dave and Calvin have?,Working on cars,Working on cars,altın,CORRECT,kat1,CORRECT,True
+What shared activities do Dave and Calvin have?,Working on cars,I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What shared activities do Dave and Calvin have?,Working on cars,,boş,WRONG,kat1,WRONG,True
+What shared activities do Dave and Calvin have?,Working on cars,Photography,başka_soru,WRONG,kat1,WRONG,True
+"What is Dave's new business venture as of 1 May, 2023?",Car maintenance shop,Car maintenance shop,altın,CORRECT,kat4,CORRECT,True
+"What is Dave's new business venture as of 1 May, 2023?",Car maintenance shop,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What is Dave's new business venture as of 1 May, 2023?",Car maintenance shop,,boş,WRONG,kat4,WRONG,True
+"What is Dave's new business venture as of 1 May, 2023?",Car maintenance shop,Nearby park,başka_soru,WRONG,kat4,WRONG,True
+What type of activities does Audrey suggest for mental stimulation of the dogs?,"puzzles, training, hide-and-seek","puzzles, training, hide-and-seek",altın,CORRECT,kat4,CORRECT,True
+What type of activities does Audrey suggest for mental stimulation of the dogs?,"puzzles, training, hide-and-seek",I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What type of activities does Audrey suggest for mental stimulation of the dogs?,"puzzles, training, hide-and-seek",,boş,WRONG,kat4,WRONG,True
+What type of activities does Audrey suggest for mental stimulation of the dogs?,"puzzles, training, hide-and-seek",No,başka_soru,WRONG,kat4,WRONG,True
+What did Jon take a trip to Rome for?,To clear his mind,To clear his mind,altın,CORRECT,kat4,CORRECT,True
+What did Jon take a trip to Rome for?,To clear his mind,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Jon take a trip to Rome for?,To clear his mind,,boş,WRONG,kat4,WRONG,True
+What did Jon take a trip to Rome for?,To clear his mind,she is passionate about dance and fashion,başka_soru,WRONG,kat4,WRONG,True
+When did James depart for his trip to Canada?,"July 11, 2022","July 11, 2022",altın,CORRECT,kat2,CORRECT,True
+When did James depart for his trip to Canada?,"July 11, 2022",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did James depart for his trip to Canada?,"July 11, 2022",,boş,WRONG,kat2,WRONG,True
+When did James depart for his trip to Canada?,"July 11, 2022",dark beer,başka_soru,WRONG,kat2,WRONG,True
+"What did John do the week before August 3, 2023 involving his kids?",Had a meaningful experience at a military memorial,Had a meaningful experience at a military memorial,altın,CORRECT,kat4,CORRECT,True
+"What did John do the week before August 3, 2023 involving his kids?",Had a meaningful experience at a military memorial,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What did John do the week before August 3, 2023 involving his kids?",Had a meaningful experience at a military memorial,,boş,WRONG,kat4,WRONG,True
+"What did John do the week before August 3, 2023 involving his kids?",Had a meaningful experience at a military memorial,hiking,başka_soru,WRONG,kat4,WRONG,True
+When is Caroline's youth center putting on a talent show?,September 2023,September 2023,altın,CORRECT,kat2,CORRECT,True
+When is Caroline's youth center putting on a talent show?,September 2023,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When is Caroline's youth center putting on a talent show?,September 2023,,boş,WRONG,kat2,WRONG,True
+When is Caroline's youth center putting on a talent show?,September 2023,Since 2016,başka_soru,WRONG,kat2,WRONG,True
+What did Gina want her customers to feel in her store?,cozy and comfortable,cozy and comfortable,altın,CORRECT,kat4,CORRECT,True
+What did Gina want her customers to feel in her store?,cozy and comfortable,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Gina want her customers to feel in her store?,cozy and comfortable,,boş,WRONG,kat4,WRONG,True
+What did Gina want her customers to feel in her store?,cozy and comfortable,"build relationships with customers, create a strong brand image, stay positive",başka_soru,WRONG,kat4,WRONG,True
+What substitution does Nate suggest for butter in dairy-free baking?,dairy-free margarine or coconut oil,dairy-free margarine or coconut oil,altın,CORRECT,kat4,CORRECT,True
+What substitution does Nate suggest for butter in dairy-free baking?,dairy-free margarine or coconut oil,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What substitution does Nate suggest for butter in dairy-free baking?,dairy-free margarine or coconut oil,,boş,WRONG,kat4,WRONG,True
+What substitution does Nate suggest for butter in dairy-free baking?,dairy-free margarine or coconut oil,2019,başka_soru,WRONG,kat4,WRONG,True
+Would Caroline likely have Dr. Seuss books on her bookshelf?,"Yes, since she collects classic children's books","Yes, since she collects classic children's books",altın,CORRECT,kat3,CORRECT,True
+Would Caroline likely have Dr. Seuss books on her bookshelf?,"Yes, since she collects classic children's books",I don't know.,bilmiyorum,WRONG,kat3,WRONG,True
+Would Caroline likely have Dr. Seuss books on her bookshelf?,"Yes, since she collects classic children's books",,boş,WRONG,kat3,WRONG,True
+Would Caroline likely have Dr. Seuss books on her bookshelf?,"Yes, since she collects classic children's books",because of their inclusivity and support for LGBTQ+ individuals,başka_soru,WRONG,kat3,WRONG,True
+What personality traits might Melanie say Caroline has?,"Thoughtful, authentic, driven","Thoughtful, authentic, driven",altın,CORRECT,kat3,CORRECT,True
+What personality traits might Melanie say Caroline has?,"Thoughtful, authentic, driven",I don't know.,bilmiyorum,WRONG,kat3,WRONG,True
+What personality traits might Melanie say Caroline has?,"Thoughtful, authentic, driven",,boş,WRONG,kat3,WRONG,True
+What personality traits might Melanie say Caroline has?,"Thoughtful, authentic, driven",The week before 3 July 2023,başka_soru,WRONG,kat3,WRONG,True
+What kind of lighting does Nate's gaming room have?,red and purple lighting,red and purple lighting,altın,CORRECT,kat4,CORRECT,True
+What kind of lighting does Nate's gaming room have?,red and purple lighting,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What kind of lighting does Nate's gaming room have?,red and purple lighting,,boş,WRONG,kat4,WRONG,True
+What kind of lighting does Nate's gaming room have?,red and purple lighting,"loss, identity, and connection",başka_soru,WRONG,kat4,WRONG,True
+What did Evan offer to share with Sam after talking about healthy snacks?,the recipes for cookies,the recipes for cookies,altın,CORRECT,kat4,CORRECT,True
+What did Evan offer to share with Sam after talking about healthy snacks?,the recipes for cookies,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Evan offer to share with Sam after talking about healthy snacks?,the recipes for cookies,,boş,WRONG,kat4,WRONG,True
+What did Evan offer to share with Sam after talking about healthy snacks?,the recipes for cookies,watercolor painting classes,başka_soru,WRONG,kat4,WRONG,True
+What suggestion did Sam give to Evan to help with his knee issue?,Consider low-impact exercises or physical therapy,Consider low-impact exercises or physical therapy,altın,CORRECT,kat4,CORRECT,True
+What suggestion did Sam give to Evan to help with his knee issue?,Consider low-impact exercises or physical therapy,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What suggestion did Sam give to Evan to help with his knee issue?,Consider low-impact exercises or physical therapy,,boş,WRONG,kat4,WRONG,True
+What suggestion did Sam give to Evan to help with his knee issue?,Consider low-impact exercises or physical therapy,"July 28, 2023",başka_soru,WRONG,kat4,WRONG,True
+When did Nate get Tilly for Joanna?,"25 May, 2022","25 May, 2022",altın,CORRECT,kat1,CORRECT,True
+When did Nate get Tilly for Joanna?,"25 May, 2022",I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+When did Nate get Tilly for Joanna?,"25 May, 2022",,boş,WRONG,kat1,WRONG,True
+When did Nate get Tilly for Joanna?,"25 May, 2022",Xenoblade Chronicles,başka_soru,WRONG,kat1,WRONG,True
+What did Calvin book a flight ticket for on 1st September 2023?,Boston,Boston,altın,CORRECT,kat4,CORRECT,True
+What did Calvin book a flight ticket for on 1st September 2023?,Boston,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Calvin book a flight ticket for on 1st September 2023?,Boston,,boş,WRONG,kat4,WRONG,True
+What did Calvin book a flight ticket for on 1st September 2023?,Boston,attending a car modification workshop,başka_soru,WRONG,kat4,WRONG,True
+When did Deborah lead a meditation session during the sunset?,"week before 16 August, 2023","week before 16 August, 2023",altın,CORRECT,kat2,CORRECT,True
+When did Deborah lead a meditation session during the sunset?,"week before 16 August, 2023",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Deborah lead a meditation session during the sunset?,"week before 16 August, 2023",,boş,WRONG,kat2,WRONG,True
+When did Deborah lead a meditation session during the sunset?,"week before 16 August, 2023","Zelda BOTW for Switch , Animal Crossing: New Horizons, Overcooked 2",başka_soru,WRONG,kat2,WRONG,True
+Where did Calvin and Frank Ocean record a song together?,In the studio at Calvin's mansion,In the studio at Calvin's mansion,altın,CORRECT,kat4,CORRECT,True
+Where did Calvin and Frank Ocean record a song together?,In the studio at Calvin's mansion,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Where did Calvin and Frank Ocean record a song together?,In the studio at Calvin's mansion,,boş,WRONG,kat4,WRONG,True
+Where did Calvin and Frank Ocean record a song together?,In the studio at Calvin's mansion,"how much music means to him, it's like his passion and purpose",başka_soru,WRONG,kat4,WRONG,True
+When did Jolene and her partner try scuba diving lessons?,"Friday before 17 September, 2023","Friday before 17 September, 2023",altın,CORRECT,kat2,CORRECT,True
+When did Jolene and her partner try scuba diving lessons?,"Friday before 17 September, 2023",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Jolene and her partner try scuba diving lessons?,"Friday before 17 September, 2023",,boş,WRONG,kat2,WRONG,True
+When did Jolene and her partner try scuba diving lessons?,"Friday before 17 September, 2023","17 August, 2023",başka_soru,WRONG,kat2,WRONG,True
+What kind of dance piece did Gina's team perform to win first place?,"""Finding Freedom""","""Finding Freedom""",altın,CORRECT,kat4,CORRECT,True
+What kind of dance piece did Gina's team perform to win first place?,"""Finding Freedom""",I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What kind of dance piece did Gina's team perform to win first place?,"""Finding Freedom""",,boş,WRONG,kat4,WRONG,True
+What kind of dance piece did Gina's team perform to win first place?,"""Finding Freedom""","By the water, with natural light and Marley flooring",başka_soru,WRONG,kat4,WRONG,True
+What plans does Jon have after receiving advice at the networking event?,"Sprucing up his business plan, tweaking his pitch to investors, and working on an online platform.","Sprucing up his business plan, tweaking his pitch to investors, and working on an online platform.",altın,CORRECT,kat4,CORRECT,True
+What plans does Jon have after receiving advice at the networking event?,"Sprucing up his business plan, tweaking his pitch to investors, and working on an online platform.",I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What plans does Jon have after receiving advice at the networking event?,"Sprucing up his business plan, tweaking his pitch to investors, and working on an online platform.",,boş,WRONG,kat4,WRONG,True
+What plans does Jon have after receiving advice at the networking event?,"Sprucing up his business plan, tweaking his pitch to investors, and working on an online platform.",June 2023,başka_soru,WRONG,kat4,WRONG,True
+When was Jolene in Bogota?,in summer 2022,in summer 2022,altın,CORRECT,kat2,CORRECT,True
+When was Jolene in Bogota?,in summer 2022,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When was Jolene in Bogota?,in summer 2022,,boş,WRONG,kat2,WRONG,True
+When was Jolene in Bogota?,in summer 2022,in 2021,başka_soru,WRONG,kat2,WRONG,True
+What gave Deborah peace in the garden she visited?,Roses and dahlias,Roses and dahlias,altın,CORRECT,kat4,CORRECT,True
+What gave Deborah peace in the garden she visited?,Roses and dahlias,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What gave Deborah peace in the garden she visited?,Roses and dahlias,,boş,WRONG,kat4,WRONG,True
+What gave Deborah peace in the garden she visited?,Roses and dahlias,"Friday before 17 September, 2023",başka_soru,WRONG,kat4,WRONG,True
+When did Deborah`s mother pass away?,a few years before 2023,a few years before 2023,altın,CORRECT,kat2,CORRECT,True
+When did Deborah`s mother pass away?,a few years before 2023,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Deborah`s mother pass away?,a few years before 2023,,boş,WRONG,kat2,WRONG,True
+When did Deborah`s mother pass away?,a few years before 2023,when she was 10,başka_soru,WRONG,kat2,WRONG,True
+What encouragement does Nate give to Joanna after her setback?,"rejections don't define her, keep grinding and she'll find the perfect opportunity","rejections don't define her, keep grinding and she'll find the perfect opportunity",altın,CORRECT,kat4,CORRECT,True
+What encouragement does Nate give to Joanna after her setback?,"rejections don't define her, keep grinding and she'll find the perfect opportunity",I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What encouragement does Nate give to Joanna after her setback?,"rejections don't define her, keep grinding and she'll find the perfect opportunity",,boş,WRONG,kat4,WRONG,True
+What encouragement does Nate give to Joanna after her setback?,"rejections don't define her, keep grinding and she'll find the perfect opportunity",red and purple lighting,başka_soru,WRONG,kat4,WRONG,True
+How did Maria start volunteering at the homeless shelter?,Witnessed a family struggling on the streets and reached out to the shelter,Witnessed a family struggling on the streets and reached out to the shelter,altın,CORRECT,kat4,CORRECT,True
+How did Maria start volunteering at the homeless shelter?,Witnessed a family struggling on the streets and reached out to the shelter,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+How did Maria start volunteering at the homeless shelter?,Witnessed a family struggling on the streets and reached out to the shelter,,boş,WRONG,kat4,WRONG,True
+How did Maria start volunteering at the homeless shelter?,Witnessed a family struggling on the streets and reached out to the shelter,assistant manager,başka_soru,WRONG,kat4,WRONG,True
+What does Melanie do with her family on hikes?,"Roast marshmallows, tell stories","Roast marshmallows, tell stories",altın,CORRECT,kat1,CORRECT,True
+What does Melanie do with her family on hikes?,"Roast marshmallows, tell stories",I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What does Melanie do with her family on hikes?,"Roast marshmallows, tell stories",,boş,WRONG,kat1,WRONG,True
+What does Melanie do with her family on hikes?,"Roast marshmallows, tell stories",in awe of the universe,başka_soru,WRONG,kat1,WRONG,True
+What fun activity did Evan mention doing in July 2023?,skiing,skiing,altın,CORRECT,kat4,CORRECT,True
+What fun activity did Evan mention doing in July 2023?,skiing,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What fun activity did Evan mention doing in July 2023?,skiing,,boş,WRONG,kat4,WRONG,True
+What fun activity did Evan mention doing in July 2023?,skiing,a sense of joy and freedom,başka_soru,WRONG,kat4,WRONG,True
+Why did Caroline choose the adoption agency?,because of their inclusivity and support for LGBTQ+ individuals,because of their inclusivity and support for LGBTQ+ individuals,altın,CORRECT,kat4,CORRECT,True
+Why did Caroline choose the adoption agency?,because of their inclusivity and support for LGBTQ+ individuals,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Why did Caroline choose the adoption agency?,because of their inclusivity and support for LGBTQ+ individuals,,boş,WRONG,kat4,WRONG,True
+Why did Caroline choose the adoption agency?,because of their inclusivity and support for LGBTQ+ individuals,The sunday before 25 May 2023,başka_soru,WRONG,kat4,WRONG,True
+What fantasy movies does Tim like?,"Lord of the Rings, Harry Potter, and Star Wars.","Lord of the Rings, Harry Potter, and Star Wars.",altın,CORRECT,kat1,CORRECT,True
+What fantasy movies does Tim like?,"Lord of the Rings, Harry Potter, and Star Wars.",I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What fantasy movies does Tim like?,"Lord of the Rings, Harry Potter, and Star Wars.",,boş,WRONG,kat1,WRONG,True
+What fantasy movies does Tim like?,"Lord of the Rings, Harry Potter, and Star Wars.",a map of Middle-earth from LOTR,başka_soru,WRONG,kat1,WRONG,True
+What did Sam offer Evan regarding yoga?,Support and tips,Support and tips,altın,CORRECT,kat4,CORRECT,True
+What did Sam offer Evan regarding yoga?,Support and tips,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Sam offer Evan regarding yoga?,Support and tips,,boş,WRONG,kat4,WRONG,True
+What did Sam offer Evan regarding yoga?,Support and tips,"Unhealthy snacks, sweets, yoga, places with beautiful views",başka_soru,WRONG,kat4,WRONG,True
+Which places in Canada was Evan visiting in July 2023?,"Banff, Rocky Mountains","Banff, Rocky Mountains",altın,CORRECT,kat2,CORRECT,True
+Which places in Canada was Evan visiting in July 2023?,"Banff, Rocky Mountains",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+Which places in Canada was Evan visiting in July 2023?,"Banff, Rocky Mountains",,boş,WRONG,kat2,WRONG,True
+Which places in Canada was Evan visiting in July 2023?,"Banff, Rocky Mountains",diet plan and low-impact exercises,başka_soru,WRONG,kat2,WRONG,True
+Where was Tim in the week before 16 November 2023?,UK,UK,altın,CORRECT,kat2,CORRECT,True
+Where was Tim in the week before 16 November 2023?,UK,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+Where was Tim in the week before 16 November 2023?,UK,,boş,WRONG,kat2,WRONG,True
+Where was Tim in the week before 16 November 2023?,UK,"Yoga, strength training",başka_soru,WRONG,kat2,WRONG,True
+Which books has John recommended to James?,"The Name of the Wind, Stormlight Archive, Kingkiller Chronicles, Expanse","The Name of the Wind, Stormlight Archive, Kingkiller Chronicles, Expanse",altın,CORRECT,kat1,CORRECT,True
+Which books has John recommended to James?,"The Name of the Wind, Stormlight Archive, Kingkiller Chronicles, Expanse",I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+Which books has John recommended to James?,"The Name of the Wind, Stormlight Archive, Kingkiller Chronicles, Expanse",,boş,WRONG,kat1,WRONG,True
+Which books has John recommended to James?,"The Name of the Wind, Stormlight Archive, Kingkiller Chronicles, Expanse","October 20, 2022",başka_soru,WRONG,kat1,WRONG,True
+"How did Jolene come to have her pet, Susie?",She adopted her two years ago when feeling lonely.,She adopted her two years ago when feeling lonely.,altın,CORRECT,kat4,CORRECT,True
+"How did Jolene come to have her pet, Susie?",She adopted her two years ago when feeling lonely.,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"How did Jolene come to have her pet, Susie?",She adopted her two years ago when feeling lonely.,,boş,WRONG,kat4,WRONG,True
+"How did Jolene come to have her pet, Susie?",She adopted her two years ago when feeling lonely.,"first week of April, 2023",başka_soru,WRONG,kat4,WRONG,True
+What event is Nate organizing in June 2022?,A gaming party,A gaming party,altın,CORRECT,kat4,CORRECT,True
+What event is Nate organizing in June 2022?,A gaming party,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What event is Nate organizing in June 2022?,A gaming party,,boş,WRONG,kat4,WRONG,True
+What event is Nate organizing in June 2022?,A gaming party,nine,başka_soru,WRONG,kat4,WRONG,True
+What game was James playing in the online gaming tournament in April 2022?,Apex Legends,Apex Legends,altın,CORRECT,kat4,CORRECT,True
+What game was James playing in the online gaming tournament in April 2022?,Apex Legends,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What game was James playing in the online gaming tournament in April 2022?,Apex Legends,,boş,WRONG,kat4,WRONG,True
+What game was James playing in the online gaming tournament in April 2022?,Apex Legends,call her,başka_soru,WRONG,kat4,WRONG,True
+When will Tim leave for Ireland?,"February, 2024","February, 2024",altın,CORRECT,kat2,CORRECT,True
+When will Tim leave for Ireland?,"February, 2024",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When will Tim leave for Ireland?,"February, 2024",,boş,WRONG,kat2,WRONG,True
+When will Tim leave for Ireland?,"February, 2024",California or Florida,başka_soru,WRONG,kat2,WRONG,True
+"What did the donations help John's community acquire on 16 August, 2023?",a brand new fire truck,a brand new fire truck,altın,CORRECT,kat4,CORRECT,True
+"What did the donations help John's community acquire on 16 August, 2023?",a brand new fire truck,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What did the donations help John's community acquire on 16 August, 2023?",a brand new fire truck,,boş,WRONG,kat4,WRONG,True
+"What did the donations help John's community acquire on 16 August, 2023?",a brand new fire truck,Flood,başka_soru,WRONG,kat4,WRONG,True
+"What book did Tim just finish reading on 8th December, 2023?","""A Dance with Dragons""","""A Dance with Dragons""",altın,CORRECT,kat4,CORRECT,True
+"What book did Tim just finish reading on 8th December, 2023?","""A Dance with Dragons""",I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What book did Tim just finish reading on 8th December, 2023?","""A Dance with Dragons""",,boş,WRONG,kat4,WRONG,True
+"What book did Tim just finish reading on 8th December, 2023?","""A Dance with Dragons""",by backing each other up and not quitting,başka_soru,WRONG,kat4,WRONG,True
+"What special memories does Audrey have with her childhood dog, Max?","Long walks in the neighborhood, exploring new paths, sharing worries and hopes","Long walks in the neighborhood, exploring new paths, sharing worries and hopes",altın,CORRECT,kat4,CORRECT,True
+"What special memories does Audrey have with her childhood dog, Max?","Long walks in the neighborhood, exploring new paths, sharing worries and hopes",I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What special memories does Audrey have with her childhood dog, Max?","Long walks in the neighborhood, exploring new paths, sharing worries and hopes",,boş,WRONG,kat4,WRONG,True
+"What special memories does Audrey have with her childhood dog, Max?","Long walks in the neighborhood, exploring new paths, sharing worries and hopes",The dog park,başka_soru,WRONG,kat4,WRONG,True
+Where did James plan to visit after Toronto?,Vancouver,Vancouver,altın,CORRECT,kat4,CORRECT,True
+Where did James plan to visit after Toronto?,Vancouver,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Where did James plan to visit after Toronto?,Vancouver,,boş,WRONG,kat4,WRONG,True
+Where did James plan to visit after Toronto?,Vancouver,One month,başka_soru,WRONG,kat4,WRONG,True
+When did Andrew adopt Scout?,few days before November 2023,few days before November 2023,altın,CORRECT,kat2,CORRECT,True
+When did Andrew adopt Scout?,few days before November 2023,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Andrew adopt Scout?,few days before November 2023,,boş,WRONG,kat2,WRONG,True
+When did Andrew adopt Scout?,few days before November 2023,Install a bird feeder outside where he can see the birds without going outdoors.,başka_soru,WRONG,kat2,WRONG,True
+What did Jolene and Anna discuss while watching the sunset by the sea?,They realized they inspire each other,They realized they inspire each other,altın,CORRECT,kat4,CORRECT,True
+What did Jolene and Anna discuss while watching the sunset by the sea?,They realized they inspire each other,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Jolene and Anna discuss while watching the sunset by the sea?,They realized they inspire each other,,boş,WRONG,kat4,WRONG,True
+What did Jolene and Anna discuss while watching the sunset by the sea?,They realized they inspire each other,in summer 2022,başka_soru,WRONG,kat4,WRONG,True
+What setback did Melanie face in October 2023?,She got hurt and had to take a break from pottery.,She got hurt and had to take a break from pottery.,altın,CORRECT,kat4,CORRECT,True
+What setback did Melanie face in October 2023?,She got hurt and had to take a break from pottery.,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What setback did Melanie face in October 2023?,She got hurt and had to take a break from pottery.,,boş,WRONG,kat4,WRONG,True
+What setback did Melanie face in October 2023?,She got hurt and had to take a break from pottery.,Sunsets,başka_soru,WRONG,kat4,WRONG,True
+What is Nate's favorite video game?,Xenoblade Chronicles,Xenoblade Chronicles,altın,CORRECT,kat4,CORRECT,True
+What is Nate's favorite video game?,Xenoblade Chronicles,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What is Nate's favorite video game?,Xenoblade Chronicles,,boş,WRONG,kat4,WRONG,True
+What is Nate's favorite video game?,Xenoblade Chronicles,finished her screenplay and printed it,başka_soru,WRONG,kat4,WRONG,True
+When did Jolene adopt her snake Susie?,in 2021,in 2021,altın,CORRECT,kat2,CORRECT,True
+When did Jolene adopt her snake Susie?,in 2021,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Jolene adopt her snake Susie?,in 2021,,boş,WRONG,kat2,WRONG,True
+When did Jolene adopt her snake Susie?,in 2021,"candles, music, essential oils",başka_soru,WRONG,kat2,WRONG,True
+"What movie did Nate recently watch and enjoy on October 6, 2022?",Little Women,Little Women,altın,CORRECT,kat4,CORRECT,True
+"What movie did Nate recently watch and enjoy on October 6, 2022?",Little Women,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What movie did Nate recently watch and enjoy on October 6, 2022?",Little Women,,boş,WRONG,kat4,WRONG,True
+"What movie did Nate recently watch and enjoy on October 6, 2022?",Little Women,Xenoblade Chronicles,başka_soru,WRONG,kat4,WRONG,True
+Which language is Tim learning?,German,German,altın,CORRECT,kat4,CORRECT,True
+Which language is Tim learning?,German,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Which language is Tim learning?,German,,boş,WRONG,kat4,WRONG,True
+Which language is Tim learning?,German,"Seeing their growth, improvement, and confidence",başka_soru,WRONG,kat4,WRONG,True
+In what country did Jolene buy snake Seraphim?,In France,In France,altın,CORRECT,kat3,CORRECT,True
+In what country did Jolene buy snake Seraphim?,In France,I don't know.,bilmiyorum,WRONG,kat3,WRONG,True
+In what country did Jolene buy snake Seraphim?,In France,,boş,WRONG,kat3,WRONG,True
+In what country did Jolene buy snake Seraphim?,In France,electricity engineering project,başka_soru,WRONG,kat3,WRONG,True
+What is Gina's favorite style of dance?,Contemporary,Contemporary,altın,CORRECT,kat4,CORRECT,True
+What is Gina's favorite style of dance?,Contemporary,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What is Gina's favorite style of dance?,Contemporary,,boş,WRONG,kat4,WRONG,True
+What is Gina's favorite style of dance?,Contemporary,June 2023,başka_soru,WRONG,kat4,WRONG,True
+What activity did Maria take up with her friends from church in August 2023?,community work,community work,altın,CORRECT,kat4,CORRECT,True
+What activity did Maria take up with her friends from church in August 2023?,community work,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What activity did Maria take up with her friends from church in August 2023?,community work,,boş,WRONG,kat4,WRONG,True
+What activity did Maria take up with her friends from church in August 2023?,community work,Witnessed a family struggling on the streets and reached out to the shelter,başka_soru,WRONG,kat4,WRONG,True
+Which US states might Tim be in during September 2023 based on his plans of visiting Universal Studios?,California or Florida,California or Florida,altın,CORRECT,kat3,CORRECT,True
+Which US states might Tim be in during September 2023 based on his plans of visiting Universal Studios?,California or Florida,I don't know.,bilmiyorum,WRONG,kat3,WRONG,True
+Which US states might Tim be in during September 2023 based on his plans of visiting Universal Studios?,California or Florida,,boş,WRONG,kat3,WRONG,True
+Which US states might Tim be in during September 2023 based on his plans of visiting Universal Studios?,California or Florida,August 2023,başka_soru,WRONG,kat3,WRONG,True
+Does Calvin want to expand his brand?,yes,yes,altın,CORRECT,kat1,CORRECT,True
+Does Calvin want to expand his brand?,yes,I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+Does Calvin want to expand his brand?,yes,,boş,WRONG,kat1,WRONG,True
+Does Calvin want to expand his brand?,yes,two times,başka_soru,WRONG,kat1,WRONG,True
+When did Melanie sign up for a pottery class?,2 July 2023,2 July 2023,altın,CORRECT,kat2,CORRECT,True
+When did Melanie sign up for a pottery class?,2 July 2023,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Melanie sign up for a pottery class?,2 July 2023,,boş,WRONG,kat2,WRONG,True
+When did Melanie sign up for a pottery class?,2 July 2023,"pottery, camping, painting, swimming",başka_soru,WRONG,kat2,WRONG,True
+Who was injured in Evan's family?,Evan's son and Evan himself,Evan's son and Evan himself,altın,CORRECT,kat1,CORRECT,True
+Who was injured in Evan's family?,Evan's son and Evan himself,I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+Who was injured in Evan's family?,Evan's son and Evan himself,,boş,WRONG,kat1,WRONG,True
+Who was injured in Evan's family?,Evan's son and Evan himself,"Their experiences likely lead them to view challenges as opportunities for growth and change. They both have embraced healthier lifestyles, indicating a proactive approach to managing stress and challenges.",başka_soru,WRONG,kat1,WRONG,True
+What career milestone did John achieve recently in September 2022?,making his first mobile game,making his first mobile game,altın,CORRECT,kat4,CORRECT,True
+What career milestone did John achieve recently in September 2022?,making his first mobile game,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What career milestone did John achieve recently in September 2022?,making his first mobile game,,boş,WRONG,kat4,WRONG,True
+What career milestone did John achieve recently in September 2022?,making his first mobile game,strategy and RPG games,başka_soru,WRONG,kat4,WRONG,True
+What type of ice cream does Joanna mention that Nate makes and is delicious?,Coconut milk ice cream,Coconut milk ice cream,altın,CORRECT,kat4,CORRECT,True
+What type of ice cream does Joanna mention that Nate makes and is delicious?,Coconut milk ice cream,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What type of ice cream does Joanna mention that Nate makes and is delicious?,Coconut milk ice cream,,boş,WRONG,kat4,WRONG,True
+What type of ice cream does Joanna mention that Nate makes and is delicious?,Coconut milk ice cream,2019,başka_soru,WRONG,kat4,WRONG,True
+When did Caroline go to a pride parade during the summer?,The week before 3 July 2023,The week before 3 July 2023,altın,CORRECT,kat2,CORRECT,True
+When did Caroline go to a pride parade during the summer?,The week before 3 July 2023,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Caroline go to a pride parade during the summer?,The week before 3 July 2023,,boş,WRONG,kat2,WRONG,True
+When did Caroline go to a pride parade during the summer?,The week before 3 July 2023,abstract art,başka_soru,WRONG,kat2,WRONG,True
+How long does John usually hold the yoga pose he shared with Tim?,30-60 seconds,30-60 seconds,altın,CORRECT,kat4,CORRECT,True
+How long does John usually hold the yoga pose he shared with Tim?,30-60 seconds,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+How long does John usually hold the yoga pose he shared with Tim?,30-60 seconds,,boş,WRONG,kat4,WRONG,True
+How long does John usually hold the yoga pose he shared with Tim?,30-60 seconds,"""Harry Potter and the Philosopher's Stone""",başka_soru,WRONG,kat4,WRONG,True
+Why did Maria need to help her cousin find a new place to live?,Her cousin had to leave and find a new place in a hurry.,Her cousin had to leave and find a new place in a hurry.,altın,CORRECT,kat4,CORRECT,True
+Why did Maria need to help her cousin find a new place to live?,Her cousin had to leave and find a new place in a hurry.,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Why did Maria need to help her cousin find a new place to live?,Her cousin had to leave and find a new place in a hurry.,,boş,WRONG,kat4,WRONG,True
+Why did Maria need to help her cousin find a new place to live?,Her cousin had to leave and find a new place in a hurry.,a brand new fire truck,başka_soru,WRONG,kat4,WRONG,True
+What items des John mention having as a child?,"A doll, a film camera","A doll, a film camera",altın,CORRECT,kat1,CORRECT,True
+What items des John mention having as a child?,"A doll, a film camera",I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What items des John mention having as a child?,"A doll, a film camera",,boş,WRONG,kat1,WRONG,True
+What items des John mention having as a child?,"A doll, a film camera",April.2023,başka_soru,WRONG,kat1,WRONG,True
+What kind of event did Jolene present at recently?,virtual conference,virtual conference,altın,CORRECT,kat4,CORRECT,True
+What kind of event did Jolene present at recently?,virtual conference,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What kind of event did Jolene present at recently?,virtual conference,,boş,WRONG,kat4,WRONG,True
+What kind of event did Jolene present at recently?,virtual conference,They realized they inspire each other,başka_soru,WRONG,kat4,WRONG,True
+What hobby did Calvin take up recently?,Photography,Photography,altın,CORRECT,kat4,CORRECT,True
+What hobby did Calvin take up recently?,Photography,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What hobby did Calvin take up recently?,Photography,,boş,WRONG,kat4,WRONG,True
+What hobby did Calvin take up recently?,Photography,last week of August 2023,başka_soru,WRONG,kat4,WRONG,True
+How long did Dave's work on the Ford Mustang take?,nearly two months,nearly two months,altın,CORRECT,kat2,CORRECT,True
+How long did Dave's work on the Ford Mustang take?,nearly two months,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+How long did Dave's work on the Ford Mustang take?,nearly two months,,boş,WRONG,kat2,WRONG,True
+How long did Dave's work on the Ford Mustang take?,nearly two months,"September 1, 2023",başka_soru,WRONG,kat2,WRONG,True
+What kind of tattoo does Audrey have on her arm?,Tattoos of her four dogs.,Tattoos of her four dogs.,altın,CORRECT,kat1,CORRECT,True
+What kind of tattoo does Audrey have on her arm?,Tattoos of her four dogs.,I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What kind of tattoo does Audrey have on her arm?,Tattoos of her four dogs.,,boş,WRONG,kat1,WRONG,True
+What kind of tattoo does Audrey have on her arm?,Tattoos of her four dogs.,"June, 2023",başka_soru,WRONG,kat1,WRONG,True
+How old is Jolene?,likely no more than 30; since she's in school,likely no more than 30; since she's in school,altın,CORRECT,kat3,CORRECT,True
+How old is Jolene?,likely no more than 30; since she's in school,I don't know.,bilmiyorum,WRONG,kat3,WRONG,True
+How old is Jolene?,likely no more than 30; since she's in school,,boş,WRONG,kat3,WRONG,True
+How old is Jolene?,likely no more than 30; since she's in school,"yoga, meditation, walks, and mindfulness",başka_soru,WRONG,kat3,WRONG,True
+When did John get an ankle injury in 2023?,"around November 16, 2023","around November 16, 2023",altın,CORRECT,kat1,CORRECT,True
+When did John get an ankle injury in 2023?,"around November 16, 2023",I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+When did John get an ankle injury in 2023?,"around November 16, 2023",,boş,WRONG,kat1,WRONG,True
+When did John get an ankle injury in 2023?,"around November 16, 2023","Januarty 5, 2024",başka_soru,WRONG,kat1,WRONG,True
+How did Evan feel when he painted the piece with the bird flying over it?,a sense of joy and freedom,a sense of joy and freedom,altın,CORRECT,kat4,CORRECT,True
+How did Evan feel when he painted the piece with the bird flying over it?,a sense of joy and freedom,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+How did Evan feel when he painted the piece with the bird flying over it?,a sense of joy and freedom,,boş,WRONG,kat4,WRONG,True
+How did Evan feel when he painted the piece with the bird flying over it?,a sense of joy and freedom,"Unhealthy snacks, sweets, yoga, places with beautiful views",başka_soru,WRONG,kat4,WRONG,True
+Does John live close to a beach or the mountains?,beach,beach,altın,CORRECT,kat3,CORRECT,True
+Does John live close to a beach or the mountains?,beach,I don't know.,bilmiyorum,WRONG,kat3,WRONG,True
+Does John live close to a beach or the mountains?,beach,,boş,WRONG,kat3,WRONG,True
+Does John live close to a beach or the mountains?,beach,volunteered at a homeless shelter,başka_soru,WRONG,kat3,WRONG,True
+Where was Calvin located in the last week of October 2023?,Tokyo,Tokyo,altın,CORRECT,kat2,CORRECT,True
+Where was Calvin located in the last week of October 2023?,Tokyo,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+Where was Calvin located in the last week of October 2023?,Tokyo,,boş,WRONG,kat2,WRONG,True
+Where was Calvin located in the last week of October 2023?,Tokyo,fixing things,başka_soru,WRONG,kat2,WRONG,True
+Which outdoor gear company likely signed up John for an endorsement deal?,Under Armour,Under Armour,altın,CORRECT,kat3,CORRECT,True
+Which outdoor gear company likely signed up John for an endorsement deal?,Under Armour,I don't know.,bilmiyorum,WRONG,kat3,WRONG,True
+Which outdoor gear company likely signed up John for an endorsement deal?,Under Armour,,boş,WRONG,kat3,WRONG,True
+Which outdoor gear company likely signed up John for an endorsement deal?,Under Armour,"improve shooting percentage, win a championship",başka_soru,WRONG,kat3,WRONG,True
+What did Joanna discover at the library in Woodhaven?,cool old book collection,cool old book collection,altın,CORRECT,kat4,CORRECT,True
+What did Joanna discover at the library in Woodhaven?,cool old book collection,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Joanna discover at the library in Woodhaven?,cool old book collection,,boş,WRONG,kat4,WRONG,True
+What did Joanna discover at the library in Woodhaven?,cool old book collection,"25 May, 2022",başka_soru,WRONG,kat4,WRONG,True
+"What did Andrew and his GF do on the Monday before July 24, 2023?",volunteered at a pet shelter,volunteered at a pet shelter,altın,CORRECT,kat4,CORRECT,True
+"What did Andrew and his GF do on the Monday before July 24, 2023?",volunteered at a pet shelter,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What did Andrew and his GF do on the Monday before July 24, 2023?",volunteered at a pet shelter,,boş,WRONG,kat4,WRONG,True
+"What did Andrew and his GF do on the Monday before July 24, 2023?",volunteered at a pet shelter,"They definitely prefer nice, sunny days in the grass.",başka_soru,WRONG,kat4,WRONG,True
+When did Maria start volunteering at the homeless shelter?,Around August 2022,Around August 2022,altın,CORRECT,kat2,CORRECT,True
+When did Maria start volunteering at the homeless shelter?,Around August 2022,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Maria start volunteering at the homeless shelter?,Around August 2022,,boş,WRONG,kat2,WRONG,True
+When did Maria start volunteering at the homeless shelter?,Around August 2022,Kyle,başka_soru,WRONG,kat2,WRONG,True
+Why did Jon shut down his bank account?,for his business,for his business,altın,CORRECT,kat4,CORRECT,True
+Why did Jon shut down his bank account?,for his business,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Why did Jon shut down his bank account?,for his business,,boş,WRONG,kat4,WRONG,True
+Why did Jon shut down his bank account?,for his business,To clear his mind,başka_soru,WRONG,kat4,WRONG,True
+Who was the new addition to Nate's family in May 2022?,Max,Max,altın,CORRECT,kat2,CORRECT,True
+Who was the new addition to Nate's family in May 2022?,Max,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+Who was the new addition to Nate's family in May 2022?,Max,,boş,WRONG,kat2,WRONG,True
+Who was the new addition to Nate's family in May 2022?,Max,four months,başka_soru,WRONG,kat2,WRONG,True
+What is the name of John's one-year-old child?,Kyle,Kyle,altın,CORRECT,kat4,CORRECT,True
+What is the name of John's one-year-old child?,Kyle,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What is the name of John's one-year-old child?,Kyle,,boş,WRONG,kat4,WRONG,True
+What is the name of John's one-year-old child?,Kyle,April.2023,başka_soru,WRONG,kat4,WRONG,True
+"What did Nate do for Joanna on 25 May, 2022?",get her a stuffed animal,get her a stuffed animal,altın,CORRECT,kat4,CORRECT,True
+"What did Nate do for Joanna on 25 May, 2022?",get her a stuffed animal,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What did Nate do for Joanna on 25 May, 2022?",get her a stuffed animal,,boş,WRONG,kat4,WRONG,True
+"What did Nate do for Joanna on 25 May, 2022?",get her a stuffed animal,May 2022,başka_soru,WRONG,kat4,WRONG,True
+What electronic device could Evan gift Sam to help him keep up with his fitness goals?,fitness tracker,fitness tracker,altın,CORRECT,kat3,CORRECT,True
+What electronic device could Evan gift Sam to help him keep up with his fitness goals?,fitness tracker,I don't know.,bilmiyorum,WRONG,kat3,WRONG,True
+What electronic device could Evan gift Sam to help him keep up with his fitness goals?,fitness tracker,,boş,WRONG,kat3,WRONG,True
+What electronic device could Evan gift Sam to help him keep up with his fitness goals?,fitness tracker,observing nature and painting what is seen,başka_soru,WRONG,kat3,WRONG,True
+What did Maria make for her home to remind her of a trip to England?,painting of a castle on a hill,painting of a castle on a hill,altın,CORRECT,kat4,CORRECT,True
+What did Maria make for her home to remind her of a trip to England?,painting of a castle on a hill,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Maria make for her home to remind her of a trip to England?,painting of a castle on a hill,,boş,WRONG,kat4,WRONG,True
+What did Maria make for her home to remind her of a trip to England?,painting of a castle on a hill,have dinner with friends from the gym,başka_soru,WRONG,kat4,WRONG,True
+How often does Audrey meet up with other dog owners for tips and playdates?,Once a week,Once a week,altın,CORRECT,kat4,CORRECT,True
+How often does Audrey meet up with other dog owners for tips and playdates?,Once a week,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+How often does Audrey meet up with other dog owners for tips and playdates?,Once a week,,boş,WRONG,kat4,WRONG,True
+How often does Audrey meet up with other dog owners for tips and playdates?,Once a week,"June, 2023",başka_soru,WRONG,kat4,WRONG,True
+What advice does Gina give to Jon about running a successful business?,"build relationships with customers, create a strong brand image, stay positive","build relationships with customers, create a strong brand image, stay positive",altın,CORRECT,kat4,CORRECT,True
+What advice does Gina give to Jon about running a successful business?,"build relationships with customers, create a strong brand image, stay positive",I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What advice does Gina give to Jon about running a successful business?,"build relationships with customers, create a strong brand image, stay positive",,boş,WRONG,kat4,WRONG,True
+What advice does Gina give to Jon about running a successful business?,"build relationships with customers, create a strong brand image, stay positive",28 January 2023,başka_soru,WRONG,kat4,WRONG,True
+What type of individuals does the adoption agency Caroline is considering support?,LGBTQ+ individuals,LGBTQ+ individuals,altın,CORRECT,kat4,CORRECT,True
+What type of individuals does the adoption agency Caroline is considering support?,LGBTQ+ individuals,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What type of individuals does the adoption agency Caroline is considering support?,LGBTQ+ individuals,,boş,WRONG,kat4,WRONG,True
+What type of individuals does the adoption agency Caroline is considering support?,LGBTQ+ individuals,The week before 3 July 2023,başka_soru,WRONG,kat4,WRONG,True
+"What painting did Melanie show to Caroline on October 13, 2023?",A painting inspired by sunsets with a pink sky.,A painting inspired by sunsets with a pink sky.,altın,CORRECT,kat4,CORRECT,True
+"What painting did Melanie show to Caroline on October 13, 2023?",A painting inspired by sunsets with a pink sky.,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What painting did Melanie show to Caroline on October 13, 2023?",A painting inspired by sunsets with a pink sky.,,boş,WRONG,kat4,WRONG,True
+"What painting did Melanie show to Caroline on October 13, 2023?",A painting inspired by sunsets with a pink sky.,Melanie's daughter,başka_soru,WRONG,kat4,WRONG,True
+How does Nate describe the stuffed animal he got for Joanna?,A stuffed animal to remind you of the good vibes,A stuffed animal to remind you of the good vibes,altın,CORRECT,kat4,CORRECT,True
+How does Nate describe the stuffed animal he got for Joanna?,A stuffed animal to remind you of the good vibes,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+How does Nate describe the stuffed animal he got for Joanna?,A stuffed animal to remind you of the good vibes,,boş,WRONG,kat4,WRONG,True
+How does Nate describe the stuffed animal he got for Joanna?,A stuffed animal to remind you of the good vibes,Little Women,başka_soru,WRONG,kat4,WRONG,True
+When did Nate adopt Max?,May 2022,May 2022,altın,CORRECT,kat2,CORRECT,True
+When did Nate adopt Max?,May 2022,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Nate adopt Max?,May 2022,,boş,WRONG,kat2,WRONG,True
+When did Nate adopt Max?,May 2022,chocolate cake with raspberries,başka_soru,WRONG,kat2,WRONG,True
+What tradition does Tim mention they love during Thanksgiving?,Prepping the feast and talking about what they're thankful for,Prepping the feast and talking about what they're thankful for,altın,CORRECT,kat4,CORRECT,True
+What tradition does Tim mention they love during Thanksgiving?,Prepping the feast and talking about what they're thankful for,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What tradition does Tim mention they love during Thanksgiving?,Prepping the feast and talking about what they're thankful for,,boş,WRONG,kat4,WRONG,True
+What tradition does Tim mention they love during Thanksgiving?,Prepping the feast and talking about what they're thankful for,German,başka_soru,WRONG,kat4,WRONG,True
+What made Gina choose the furniture and decor for her store?,personal style and customer comfort,personal style and customer comfort,altın,CORRECT,kat4,CORRECT,True
+What made Gina choose the furniture and decor for her store?,personal style and customer comfort,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What made Gina choose the furniture and decor for her store?,personal style and customer comfort,,boş,WRONG,kat4,WRONG,True
+What made Gina choose the furniture and decor for her store?,personal style and customer comfort,Yes,başka_soru,WRONG,kat4,WRONG,True
+What map does Tim show to his friend John?,a map of Middle-earth from LOTR,a map of Middle-earth from LOTR,altın,CORRECT,kat4,CORRECT,True
+What map does Tim show to his friend John?,a map of Middle-earth from LOTR,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What map does Tim show to his friend John?,a map of Middle-earth from LOTR,,boş,WRONG,kat4,WRONG,True
+What map does Tim show to his friend John?,a map of Middle-earth from LOTR,"Yoga, strength training",başka_soru,WRONG,kat4,WRONG,True
+When did Sam start working out at the gym?,"July 28, 2023","July 28, 2023",altın,CORRECT,kat2,CORRECT,True
+When did Sam start working out at the gym?,"July 28, 2023",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Sam start working out at the gym?,"July 28, 2023",,boş,WRONG,kat2,WRONG,True
+When did Sam start working out at the gym?,"July 28, 2023",try flavored seltzer water and dark chocolate with high cocoa content,başka_soru,WRONG,kat2,WRONG,True
+Which specific type of bird mesmerizes Andrew?,Eagles,Eagles,altın,CORRECT,kat4,CORRECT,True
+Which specific type of bird mesmerizes Andrew?,Eagles,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Which specific type of bird mesmerizes Andrew?,Eagles,,boş,WRONG,kat4,WRONG,True
+Which specific type of bird mesmerizes Andrew?,Eagles,kayaking and bungee jumping,başka_soru,WRONG,kat4,WRONG,True
+What was Deborah's mom passionate about?,Cooking,Cooking,altın,CORRECT,kat4,CORRECT,True
+What was Deborah's mom passionate about?,Cooking,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What was Deborah's mom passionate about?,Cooking,,boş,WRONG,kat4,WRONG,True
+What was Deborah's mom passionate about?,Cooking,"sitting in a spot by the window in her Mom's house, sitting by the beach, Bali, forest trail in a nearby park",başka_soru,WRONG,kat4,WRONG,True
+How did John feel about the atmosphere during the big game against the rival team?,electric and intense,electric and intense,altın,CORRECT,kat4,CORRECT,True
+How did John feel about the atmosphere during the big game against the rival team?,electric and intense,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+How did John feel about the atmosphere during the big game against the rival team?,electric and intense,,boş,WRONG,kat4,WRONG,True
+How did John feel about the atmosphere during the big game against the rival team?,electric and intense,by backing each other up and not quitting,başka_soru,WRONG,kat4,WRONG,True
+When did Joanna make a desert with almond milk?,"The Friday before 14September, 2022","The Friday before 14September, 2022",altın,CORRECT,kat2,CORRECT,True
+When did Joanna make a desert with almond milk?,"The Friday before 14September, 2022",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Joanna make a desert with almond milk?,"The Friday before 14September, 2022",,boş,WRONG,kat2,WRONG,True
+When did Joanna make a desert with almond milk?,"The Friday before 14September, 2022",red and purple lighting,başka_soru,WRONG,kat2,WRONG,True
+Where did Joanna go for a road trip for research?,Woodhaven,Woodhaven,altın,CORRECT,kat4,CORRECT,True
+Where did Joanna go for a road trip for research?,Woodhaven,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+Where did Joanna go for a road trip for research?,Woodhaven,,boş,WRONG,kat4,WRONG,True
+Where did Joanna go for a road trip for research?,Woodhaven,"The week before 14September, 2022",başka_soru,WRONG,kat4,WRONG,True
+When was Calvin's album released?,"September 11, 2023","September 11, 2023",altın,CORRECT,kat2,CORRECT,True
+When was Calvin's album released?,"September 11, 2023",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When was Calvin's album released?,"September 11, 2023",,boş,WRONG,kat2,WRONG,True
+When was Calvin's album released?,"September 11, 2023",Tokyo,başka_soru,WRONG,kat2,WRONG,True
+When did John start boot camp with his family?,April.2023,April.2023,altın,CORRECT,kat2,CORRECT,True
+When did John start boot camp with his family?,April.2023,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did John start boot camp with his family?,April.2023,,boş,WRONG,kat2,WRONG,True
+When did John start boot camp with his family?,April.2023,completion of a university degree,başka_soru,WRONG,kat2,WRONG,True
+Which new activity does Sam take up in October 2023?,kayaking,kayaking,altın,CORRECT,kat2,CORRECT,True
+Which new activity does Sam take up in October 2023?,kayaking,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+Which new activity does Sam take up in October 2023?,kayaking,,boş,WRONG,kat2,WRONG,True
+Which new activity does Sam take up in October 2023?,kayaking,"He says she's cool, incredible, like something out of a movie, and that he feels alive around her. Every moment with her is fun and energetic, also Evan feels really lucky to have someone who gets him.",başka_soru,WRONG,kat2,WRONG,True
+What is a stress reliever for Sam?,"Unhealthy snacks, sweets, yoga, places with beautiful views","Unhealthy snacks, sweets, yoga, places with beautiful views",altın,CORRECT,kat1,CORRECT,True
+What is a stress reliever for Sam?,"Unhealthy snacks, sweets, yoga, places with beautiful views",I don't know.,bilmiyorum,WRONG,kat1,WRONG,True
+What is a stress reliever for Sam?,"Unhealthy snacks, sweets, yoga, places with beautiful views",,boş,WRONG,kat1,WRONG,True
+What is a stress reliever for Sam?,"Unhealthy snacks, sweets, yoga, places with beautiful views","Banff, Rocky Mountains",başka_soru,WRONG,kat1,WRONG,True
+When did Evan and Sam planned a trip to the beach together?,"December, 2023","December, 2023",altın,CORRECT,kat2,CORRECT,True
+When did Evan and Sam planned a trip to the beach together?,"December, 2023",I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+When did Evan and Sam planned a trip to the beach together?,"December, 2023",,boş,WRONG,kat2,WRONG,True
+When did Evan and Sam planned a trip to the beach together?,"December, 2023",He relied on it for his active lifestyle and road trips,başka_soru,WRONG,kat2,WRONG,True
+What did Evan want to share with his work friends?,getting married,getting married,altın,CORRECT,kat4,CORRECT,True
+What did Evan want to share with his work friends?,getting married,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+What did Evan want to share with his work friends?,getting married,,boş,WRONG,kat4,WRONG,True
+What did Evan want to share with his work friends?,getting married,"Unhealthy snacks, sweets, yoga, places with beautiful views",başka_soru,WRONG,kat4,WRONG,True
+Which activity do Evan and Sam plan on doing together during September 2023?,painting,painting,altın,CORRECT,kat2,CORRECT,True
+Which activity do Evan and Sam plan on doing together during September 2023?,painting,I don't know.,bilmiyorum,WRONG,kat2,WRONG,True
+Which activity do Evan and Sam plan on doing together during September 2023?,painting,,boş,WRONG,kat2,WRONG,True
+Which activity do Evan and Sam plan on doing together during September 2023?,painting,the recipes for cookies,başka_soru,WRONG,kat2,WRONG,True
+"What milestone did Jolene achieve recently on 4 February, 2023?",Design and build a sustainable water purifier for a rural community,Design and build a sustainable water purifier for a rural community,altın,CORRECT,kat4,CORRECT,True
+"What milestone did Jolene achieve recently on 4 February, 2023?",Design and build a sustainable water purifier for a rural community,I don't know.,bilmiyorum,WRONG,kat4,WRONG,True
+"What milestone did Jolene achieve recently on 4 February, 2023?",Design and build a sustainable water purifier for a rural community,,boş,WRONG,kat4,WRONG,True
+"What milestone did Jolene achieve recently on 4 February, 2023?",Design and build a sustainable water purifier for a rural community,Roses and dahlias,başka_soru,WRONG,kat4,WRONG,True

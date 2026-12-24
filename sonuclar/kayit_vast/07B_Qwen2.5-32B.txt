@@ -1,0 +1,44 @@
+Loading weights:   0%|          | 0/771 [00:00<?, ?it/s]Loading weights:  71%|███████   | 548/771 [00:00<00:00, 5475.25it/s]Loading weights: 100%|██████████| 771/771 [00:00<00:00, 5511.11it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8200.45it/s]
+cihaz: cuda (bfloat16)   model: Qwen2.5-32B   bütçe: 25%   psutil: var
+GPU: NVIDIA A100 80GB PCIe, toplam 79.27 GB
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (210454 > 131072). Running this sequence through the model will result in indexing errors
+
+BÖLÜM B: birleşik sohbet 210454 token, 5882 mesaj; kontrol noktaları [20000, 40000, 60000, 80000, 100000, 120000, 140000, 160000, 200000]; 10 soru (conv-26, en eski)
+  arşiv kuruldu: 5634 mesaj, 38 sn
+  tam    20000 token: VRAM 67.24 GB (tepe 67.78), F1 0.137
+  tam    40000 token: VRAM 71.31 GB (tepe 72.24), F1 0.179
+[W1115 12:27:52.799043908 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 10682368, total: 85118156800).
+[W1115 12:27:52.012345496 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 10682368, total: 85118156800).
+[W1115 12:27:52.226775027 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 10682368, total: 85118156800).
+[W1115 12:27:52.440033644 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 10682368, total: 85118156800).
+[W1115 12:27:52.458475756 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 12779520, total: 85118156800).
+[W1115 12:27:52.458552226 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 12779520, total: 85118156800).
+  tam  ÇÖKTÜ: 58688 token okunmuşken bellek yetmedi (hedef nokta 60000)
+  bizim   20000 token: VRAM 63.12 GB (tepe 63.54), KV VRAM 1322 MB, RAM'de 14713 token, F1 0.161
+  bizim   40000 token: VRAM 64.12 GB (tepe 64.54), KV VRAM 2644 MB, RAM'de 29422 token, F1 0.150
+  bizim   60000 token: VRAM 66.14 GB (tepe 66.46), KV VRAM 3971 MB, RAM'de 44116 token, F1 0.094
+  bizim   80000 token: VRAM 67.15 GB (tepe 67.72), KV VRAM 5292 MB, RAM'de 58833 token, F1 0.104
+  bizim  100000 token: VRAM 68.16 GB (tepe 68.84), KV VRAM 6613 MB, RAM'de 73549 token, F1 0.078
+  bizim  120000 token: VRAM 69.17 GB (tepe 69.95), KV VRAM 7930 MB, RAM'de 88280 token, F1 0.113
+  bizim  140000 token: VRAM 71.22 GB (tepe 71.95), KV VRAM 9246 MB, RAM'de 103016 token, F1 0.123
+  bizim  160000 token: VRAM 72.23 GB (tepe 73.23), KV VRAM 10578 MB, RAM'de 117689 token, F1 0.038
+  bizim  200000 token: VRAM 74.27 GB (tepe 75.47), KV VRAM 13232 MB, RAM'de 147073 token, F1 0.009
+
+===== BÖLÜM B: bellek duvarı =====
+                  f1    logp  isabet  tok_sn  kopya_ms  vram_gb  tepe_vram_gb  kv_vram_mb  kv_ram_mb  ram_gb  okuma_sn
+mod   uzunluk                                                                                                         
+bizim 20000    0.161 -15.531   0.944  17.981   143.404   63.122        63.541     1321.75    3678.25   7.372    13.042
+      40000    0.150 -16.107   0.944  16.568   136.156   64.122        64.542     2644.50    7355.50  12.213    41.336
+      60000    0.094 -18.061   0.944  15.647   132.329   65.131        66.465     3971.00   11029.00  17.061    74.204
+      80000    0.104 -17.691   0.944  13.116   142.644   67.152        67.721     5291.75   14708.25  21.914   114.930
+      100000   0.078 -19.989   0.944  14.387   140.249   68.163        68.838     6612.75   18387.25  26.746   159.875
+      120000   0.113 -20.184   0.944  13.489   155.720   69.169        69.952     7930.00   22070.00  31.570   212.014
+      140000   0.123 -20.475   0.944  14.819   137.969   70.172        71.951     9246.00   25754.00  36.379   272.606
+      160000   0.038 -21.656   0.944  14.343   139.822   72.229        73.227    10577.75   29422.25  41.191   350.715
+      200000   0.009 -30.116   0.944  13.411   123.102   74.271        75.465    13231.75   36768.25  50.808   495.138
+tam   20000    0.137 -16.006     NaN  14.371       NaN   67.243        67.777     5000.00       0.00   2.410    17.766
+      40000    0.179 -16.297     NaN  11.409       NaN   71.313        72.243    10000.00       0.00   2.526    67.088
+
+Tam bağlam 58688 token'da ÇÖKTÜ (karta sığmadı).
+CSV: sonuclar/csv/fiziksel_B_Qwen2.5-32B_20261115_1224.csv

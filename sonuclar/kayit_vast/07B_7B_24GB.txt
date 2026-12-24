@@ -1,0 +1,47 @@
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   6%|▌         | 20/339 [00:00<00:02, 152.88it/s]Loading weights:  11%|█         | 36/339 [00:00<00:01, 156.28it/s]Loading weights:  15%|█▌        | 52/339 [00:00<00:02, 135.08it/s]Loading weights:  19%|█▉        | 66/339 [00:00<00:02, 112.18it/s]Loading weights:  23%|██▎       | 78/339 [00:00<00:02, 90.52it/s] Loading weights:  26%|██▌       | 88/339 [00:00<00:03, 81.85it/s]Loading weights:  29%|██▉       | 98/339 [00:00<00:02, 85.73it/s]Loading weights:  32%|███▏      | 108/339 [00:01<00:03, 74.63it/s]Loading weights:  37%|███▋      | 125/339 [00:01<00:02, 89.43it/s]Loading weights:  41%|████      | 138/339 [00:01<00:02, 89.12it/s]Loading weights:  44%|████▍     | 149/339 [00:01<00:02, 90.61it/s]Loading weights:  49%|████▉     | 166/339 [00:01<00:01, 106.85it/s]Loading weights:  54%|█████▎    | 182/339 [00:01<00:01, 105.80it/s]Loading weights:  57%|█████▋    | 193/339 [00:01<00:01, 98.01it/s] Loading weights:  63%|██████▎   | 212/339 [00:02<00:01, 102.73it/s]Loading weights:  66%|██████▌   | 223/339 [00:02<00:01, 93.70it/s] Loading weights:  69%|██████▊   | 233/339 [00:02<00:01, 86.70it/s]Loading weights:  71%|███████▏  | 242/339 [00:02<00:01, 70.03it/s]Loading weights:  74%|███████▎  | 250/339 [00:02<00:01, 64.71it/s]Loading weights:  76%|███████▌  | 258/339 [00:02<00:01, 62.37it/s]Loading weights:  78%|███████▊  | 265/339 [00:03<00:01, 55.13it/s]Loading weights:  80%|████████  | 272/339 [00:03<00:01, 51.04it/s]Loading weights:  82%|████████▏ | 278/339 [00:03<00:01, 52.84it/s]Loading weights:  84%|████████▍ | 284/339 [00:03<00:01, 48.78it/s]Loading weights: 100%|██████████| 339/339 [00:03<00:00, 95.99it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6071.32it/s]
+cihaz: cuda (bfloat16)   model: Qwen2.5-7B_24GB   bütçe: 25%   psutil: var
+VRAM sınırı: 24.0 GB (kartın tamamı 39.5 GB)
+GPU: NVIDIA A100-PCIE-40GB, toplam 39.49 GB
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (210454 > 131072). Running this sequence through the model will result in indexing errors
+
+BÖLÜM B: birleşik sohbet 210454 token, 5882 mesaj; kontrol noktaları [20000, 40000, 60000, 80000, 100000, 120000, 140000, 160000, 200000]; 10 soru (conv-26, en eski)
+  arşiv kuruldu: 5634 mesaj, 203 sn
+  tam    20000 token: VRAM 15.57 GB (tepe 15.98), F1 0.109
+  tam    40000 token: VRAM 16.46 GB (tepe 17.15), F1 0.104
+  tam    60000 token: VRAM 17.80 GB (tepe 18.78), F1 0.049
+  tam    80000 token: VRAM 18.69 GB (tepe 19.95), F1 0.064
+  tam   100000 token: VRAM 19.58 GB (tepe 21.12), F1 0.071
+  tam   120000 token: VRAM 20.92 GB (tepe 22.74), F1 0.081
+  tam  ÇÖKTÜ: 133824 token okunmuşken bellek yetmedi (hedef nokta 140000)
+  bizim   20000 token: VRAM 14.67 GB (tepe 15.08), KV VRAM 290 MB, RAM'de 14693 token, F1 0.102
+  bizim   40000 token: VRAM 14.89 GB (tepe 15.30), KV VRAM 580 MB, RAM'de 29392 token, F1 0.113
+  bizim   60000 token: VRAM 15.33 GB (tepe 15.55), KV VRAM 871 MB, RAM'de 44082 token, F1 0.048
+  bizim   80000 token: VRAM 15.55 GB (tepe 15.99), KV VRAM 1159 MB, RAM'de 58806 token, F1 0.076
+  bizim  100000 token: VRAM 15.77 GB (tepe 16.29), KV VRAM 1449 MB, RAM'de 73505 token, F1 0.050
+  bizim  120000 token: VRAM 15.99 GB (tepe 16.59), KV VRAM 1737 MB, RAM'de 88229 token, F1 0.068
+  bizim  140000 token: VRAM 16.44 GB (tepe 16.95), KV VRAM 2026 MB, RAM'de 102946 token, F1 0.061
+  bizim  160000 token: VRAM 16.66 GB (tepe 17.42), KV VRAM 2319 MB, RAM'de 117597 token, F1 0.017
+  bizim  200000 token: VRAM 17.12 GB (tepe 18.01), KV VRAM 2897 MB, RAM'de 147033 token, F1 0.008
+
+===== BÖLÜM B: bellek duvarı =====
+                  f1    logp  isabet  tok_sn  kopya_ms  vram_gb  tepe_vram_gb  kv_vram_mb  kv_ram_mb  ram_gb  okuma_sn
+mod   uzunluk                                                                                                         
+bizim 20000    0.102 -18.850   0.944  34.897   319.945   14.666        15.085     290.227    803.523   3.443     5.729
+      40000    0.113 -18.675   0.944  33.578   245.840   14.885        15.304     580.125   1607.375   4.508    20.612
+      60000    0.048 -20.194   0.944  32.398   275.488   15.106        15.554     870.516   2410.734   5.574    37.224
+      80000    0.076 -20.363   0.944  30.697   233.322   15.548        15.993    1159.047   3215.953   6.647    57.660
+      100000   0.050 -20.000   0.944  29.002   316.393   15.770        16.291    1448.945   4019.805   7.712    83.416
+      120000   0.068 -19.929   0.944  28.558   263.717   15.990        16.589    1737.477   4825.023   8.777   113.953
+      140000   0.061 -22.258   0.944  31.775   267.772   16.210        16.953    2026.391   5629.859   9.828   141.716
+      160000   0.017 -25.058   0.944  31.297   287.323   16.662        17.415    2318.914   6431.086  10.879   176.356
+      200000   0.008 -34.577   0.944  30.150   238.823   17.123        18.011    2896.633   8040.867  12.958   240.323
+tam   20000    0.109 -18.787     NaN  31.305       NaN   15.566        15.985    1093.750      0.000   2.271     5.987
+      40000    0.104 -19.069     NaN  26.128       NaN   16.457        17.154    2187.500      0.000   2.371    22.427
+      60000    0.049 -21.197     NaN  23.087       NaN   17.798        18.777    3281.250      0.000   2.371    49.779
+      80000    0.064 -21.363     NaN  20.498       NaN   18.689        19.949    4375.000      0.000   2.372    83.679
+      100000   0.071 -21.272     NaN  18.480       NaN   19.579        21.121    5468.750      0.000   2.372   125.765
+      120000   0.081 -20.880     NaN  18.587       NaN   20.921        22.744    6562.500      0.000   2.372   181.562
+
+Tam bağlam 133824 token'da ÇÖKTÜ (6 GB'a sığmadı).
+CSV: sonuclar/csv/fiziksel_B_Qwen2.5-7B_24GB_20261114_2059.csv

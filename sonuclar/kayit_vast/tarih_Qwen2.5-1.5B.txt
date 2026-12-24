@@ -1,0 +1,67 @@
+04'ün soruları: sonuclar/csv/iyilestirme_locomo_Qwen2.5-1.5B_20261031_2010.csv (400 soru)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 75/338 [00:00<00:00, 723.29it/s]Loading weights:  44%|████▍     | 148/338 [00:00<00:00, 648.16it/s]Loading weights:  65%|██████▌   | 220/338 [00:00<00:00, 665.30it/s]Loading weights:  86%|████████▌ | 291/338 [00:00<00:00, 646.75it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 673.41it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6437.35it/s]
+cihaz: cuda (bfloat16)   model: Qwen2.5-1.5B_tarih   gömme (CPU): intfloat/multilingual-e5-small   bütçe: 25%   soru seti: yeni   Porter kökü: var
+  conv-26: 17449 token, 419 mesaj, 40 soru (32 bilgilendirici), 48 sn
+  conv-30: 13250 token, 369 mesaj, 40 soru (34 bilgilendirici), 46 sn
+  conv-41: 25252 token, 663 mesaj, 40 soru (37 bilgilendirici), 62 sn
+  conv-42: 21922 token, 629 mesaj, 40 soru (29 bilgilendirici), 55 sn
+  conv-43: 25015 token, 680 mesaj, 40 soru (32 bilgilendirici), 66 sn
+  conv-44: 24551 token, 675 mesaj, 40 soru (30 bilgilendirici), 63 sn
+  conv-47: 23261 token, 689 mesaj, 40 soru (33 bilgilendirici), 56 sn
+  conv-48: 23018 token, 681 mesaj, 40 soru (34 bilgilendirici), 57 sn
+  conv-49: 18682 token, 509 mesaj, 40 soru (33 bilgilendirici), 56 sn
+  conv-50: 23449 token, 568 mesaj, 40 soru (29 bilgilendirici), 61 sn
+Tepe VRAM: 3.99 GB
+
+===== TÜM SORULAR (400 soru) =====
+(f1/icerir: büyük daha iyi; kayıp: küçük daha iyi, tam = 0)
+              f1  icerir  kayip  ortanca  iskalama  isabet  token_getirilen  token_gorulen
+kosul                                                                                     
+tam        0.290   0.302  0.000    0.000      0.00   0.000            0.000      21584.900
+en_iyi_04  0.322   0.288  0.102   -0.379      0.09   0.756          539.388       6229.688
+
+Soru türüne göre F1 [kat1 çok kanıtlı, kat2 zaman, kat3 açık uçlu, kat4 tek kanıtlı]
+kosul    tam  en_iyi_04
+tur                    
+kat1   0.227      0.232
+kat2   0.236      0.207
+kat3   0.176      0.175
+kat4   0.346      0.413
+
+tam koşuluna göre fark, eşleştirilmiş bootstrap %95 GA (F1: pozitif = daha iyi; kayıp: pozitif = daha iyi)
+  en_iyi_04        F1 +0.031 [+0.008, +0.056]   kayıp -0.102 [-0.462, +0.250]
+
+en_iyi_04 koşuluna göre fark, eşleştirilmiş bootstrap %95 GA (F1: pozitif = daha iyi; kayıp: pozitif = daha iyi)
+  tam              F1 -0.031 [-0.056, -0.008]   kayıp +0.102 [-0.254, +0.474]
+
+===== BİLGİLENDİRİCİ SORULAR (323 soru) =====
+(f1/icerir: büyük daha iyi; kayıp: küçük daha iyi, tam = 0)
+              f1  icerir  kayip  ortanca  iskalama  isabet  token_getirilen  token_gorulen
+kosul                                                                                     
+tam        0.316   0.325  0.000    0.000     0.000   0.000            0.000      21556.322
+en_iyi_04  0.351   0.307  0.309   -0.343     0.105   0.796          530.464       6213.830
+
+Soru türüne göre F1 [kat1 çok kanıtlı, kat2 zaman, kat3 açık uçlu, kat4 tek kanıtlı]
+kosul    tam  en_iyi_04
+tur                    
+kat1   0.235      0.250
+kat2   0.261      0.229
+kat3   0.231      0.232
+kat4   0.362      0.430
+
+tam koşuluna göre fark, eşleştirilmiş bootstrap %95 GA (F1: pozitif = daha iyi; kayıp: pozitif = daha iyi)
+  en_iyi_04        F1 +0.035 [+0.007, +0.063]   kayıp -0.309 [-0.764, +0.127]
+
+en_iyi_04 koşuluna göre fark, eşleştirilmiş bootstrap %95 GA (F1: pozitif = daha iyi; kayıp: pozitif = daha iyi)
+  tam              F1 -0.035 [-0.063, -0.006]   kayıp +0.309 [-0.118, +0.770]
+
+Süreler (ortanca, ms) — UYARI: 2b'ye kadar güvenilir sayılmaz:
+  arsiv_kurma_sohbet_basi   :    9838.8
+  arama_soru_basi           :      31.8
+  uretim_soru_kosul         :     437.1
+
+Tepe VRAM: 3.99 GB (tam önbellek dahil; benzetim)
+
+CSV: sonuclar/csv/f1_locomo_Qwen2.5-1.5B_tarih_kisa_20261119_2149.csv
+     sonuclar/csv/f1_ornekler_Qwen2.5-1.5B_tarih_kisa_20261119_2149.csv

@@ -1,0 +1,13 @@
+evren_anahtar.txt
+.env
+__pycache__/
+.venv*/
+.idea/
+hf/
+veri/
+kayit/
+onkontrol*/
+*.log
+*.sqlite
+sonuclar/yargic/insan_ornek_YEDEK_*.xlsx
+sonuclar/yargic/insan_ornek_BITMIS_*.xlsx

@@ -1,0 +1,93 @@
+04'ün soruları: sonuclar/csv/iyilestirme_locomo_Qwen2.5-1.5B_20261031_2010.csv (400 soru)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 17 files:   0%|          | 0/17 [00:00<?, ?it/s]Fetching 17 files:   6%|▌         | 1/17 [01:52<29:54, 112.16s/it]Fetching 17 files:  12%|█▏        | 2/17 [02:09<14:07, 56.49s/it] Fetching 17 files:  18%|█▊        | 3/17 [02:36<10:00, 42.90s/it]Fetching 17 files:  24%|██▎       | 4/17 [03:01<07:48, 36.04s/it]Fetching 17 files:  29%|██▉       | 5/17 [03:28<06:30, 32.53s/it]Fetching 17 files:  35%|███▌      | 6/17 [03:43<04:53, 26.67s/it]Fetching 17 files:  41%|████      | 7/17 [04:42<06:12, 37.29s/it]Fetching 17 files:  47%|████▋     | 8/17 [05:32<06:11, 41.32s/it]Fetching 17 files:  53%|█████▎    | 9/17 [06:20<05:48, 43.51s/it]Fetching 17 files:  59%|█████▉    | 10/17 [06:59<04:53, 41.95s/it]Fetching 17 files:  65%|██████▍   | 11/17 [07:20<03:33, 35.65s/it]Fetching 17 files:  71%|███████   | 12/17 [07:40<02:33, 30.66s/it]Fetching 17 files:  76%|███████▋  | 13/17 [08:17<02:10, 32.72s/it]Fetching 17 files:  82%|████████▏ | 14/17 [08:22<01:13, 24.49s/it]Fetching 17 files:  88%|████████▊ | 15/17 [08:23<00:34, 17.15s/it]Fetching 17 files:  94%|█████████▍| 16/17 [08:23<00:12, 12.11s/it]Fetching 17 files: 100%|██████████| 17/17 [08:23<00:00,  8.53s/it]Fetching 17 files: 100%|██████████| 17/17 [08:23<00:00, 29.63s/it]
+Loading weights:   0%|          | 0/771 [00:00<?, ?it/s]Loading weights:   0%|          | 1/771 [00:00<01:52,  6.86it/s]Loading weights:   0%|          | 2/771 [00:00<03:39,  3.51it/s]Loading weights:   1%|          | 4/771 [00:00<01:53,  6.74it/s]Loading weights:   1%|          | 5/771 [00:00<01:50,  6.93it/s]Loading weights:   1%|          | 6/771 [00:00<01:49,  7.02it/s]Loading weights:   2%|▏         | 16/771 [00:01<00:40, 18.47it/s]Loading weights:   2%|▏         | 18/771 [00:01<00:42, 17.61it/s]Loading weights:   4%|▎         | 28/771 [00:01<00:31, 23.69it/s]Loading weights:   5%|▌         | 40/771 [00:01<00:18, 39.31it/s]Loading weights:   6%|▌         | 46/771 [00:02<00:21, 33.01it/s]Loading weights:   7%|▋         | 51/771 [00:02<00:21, 33.63it/s]Loading weights:   7%|▋         | 56/771 [00:02<00:25, 27.70it/s]Loading weights:   8%|▊         | 64/771 [00:02<00:22, 31.31it/s]Loading weights:   9%|▉         | 68/771 [00:02<00:27, 25.21it/s]Loading weights:  10%|▉         | 77/771 [00:03<00:21, 32.64it/s]Loading weights:  11%|█▏        | 88/771 [00:03<00:16, 40.46it/s]Loading weights:  12%|█▏        | 93/771 [00:03<00:21, 30.86it/s]Loading weights:  13%|█▎        | 99/771 [00:03<00:25, 26.64it/s]Loading weights:  13%|█▎        | 103/771 [00:04<00:24, 27.08it/s]Loading weights:  15%|█▍        | 112/771 [00:04<00:20, 32.44it/s]Loading weights:  15%|█▌        | 116/771 [00:04<00:25, 26.08it/s]Loading weights:  16%|█▌        | 125/771 [00:04<00:18, 34.35it/s]Loading weights:  18%|█▊        | 136/771 [00:04<00:13, 47.22it/s]Loading weights:  18%|█▊        | 142/771 [00:05<00:22, 28.56it/s]Loading weights:  19%|█▉        | 148/771 [00:05<00:27, 22.71it/s]Loading weights:  20%|█▉        | 152/771 [00:06<00:39, 15.49it/s]Loading weights:  21%|██        | 161/771 [00:06<00:27, 22.32it/s]Loading weights:  22%|██▏       | 173/771 [00:06<00:18, 31.89it/s]Loading weights:  23%|██▎       | 179/771 [00:06<00:16, 35.64it/s]Loading weights:  24%|██▍       | 185/771 [00:06<00:15, 38.90it/s]Loading weights:  25%|██▍       | 191/771 [00:06<00:15, 36.29it/s]Loading weights:  25%|██▌       | 196/771 [00:07<00:15, 36.11it/s]Loading weights:  26%|██▌       | 201/771 [00:07<00:19, 28.73it/s]Loading weights:  27%|██▋       | 208/771 [00:07<00:18, 30.90it/s]Loading weights:  27%|██▋       | 212/771 [00:07<00:22, 25.01it/s]Loading weights:  29%|██▊       | 220/771 [00:07<00:16, 33.84it/s]Loading weights:  29%|██▉       | 225/771 [00:08<00:17, 31.82it/s]Loading weights:  30%|███       | 232/771 [00:08<00:16, 33.01it/s]Loading weights:  31%|███       | 236/771 [00:08<00:16, 32.04it/s]Loading weights:  32%|███▏      | 243/771 [00:08<00:15, 33.13it/s]Loading weights:  32%|███▏      | 247/771 [00:08<00:20, 25.98it/s]Loading weights:  33%|███▎      | 256/771 [00:09<00:16, 31.68it/s]Loading weights:  34%|███▎      | 260/771 [00:09<00:20, 25.31it/s]Loading weights:  35%|███▍      | 267/771 [00:09<00:18, 26.60it/s]Loading weights:  36%|███▋      | 280/771 [00:09<00:13, 37.25it/s]Loading weights:  37%|███▋      | 284/771 [00:09<00:13, 34.99it/s]Loading weights:  38%|███▊      | 292/771 [00:10<00:15, 29.95it/s]Loading weights:  38%|███▊      | 296/771 [00:10<00:15, 29.88it/s]Loading weights:  39%|███▉      | 304/771 [00:10<00:14, 32.78it/s]Loading weights:  40%|███▉      | 308/771 [00:10<00:17, 26.27it/s]Loading weights:  41%|████      | 316/771 [00:11<00:13, 34.76it/s]Loading weights:  42%|████▏     | 321/771 [00:11<00:13, 32.83it/s]Loading weights:  43%|████▎     | 329/771 [00:11<00:11, 37.35it/s]Loading weights:  44%|████▍     | 340/771 [00:11<00:08, 50.78it/s]Loading weights:  45%|████▌     | 347/771 [00:11<00:07, 54.46it/s]Loading weights:  46%|████▌     | 354/771 [00:11<00:08, 50.32it/s]Loading weights:  47%|████▋     | 364/771 [00:11<00:07, 55.33it/s]Loading weights:  49%|████▊     | 375/771 [00:12<00:06, 64.17it/s]Loading weights:  50%|████▉     | 382/771 [00:12<00:06, 64.08it/s]Loading weights:  50%|█████     | 389/771 [00:12<00:05, 64.68it/s]Loading weights:  52%|█████▏    | 400/771 [00:12<00:06, 57.26it/s]Loading weights:  54%|█████▎    | 413/771 [00:12<00:05, 66.95it/s]Loading weights:  55%|█████▍    | 424/771 [00:12<00:05, 65.00it/s]Loading weights:  57%|█████▋    | 436/771 [00:12<00:04, 71.16it/s]Loading weights:  58%|█████▊    | 444/771 [00:13<00:04, 68.02it/s]Loading weights:  58%|█████▊    | 451/771 [00:13<00:05, 59.91it/s]Loading weights:  60%|█████▉    | 461/771 [00:13<00:04, 66.92it/s]Loading weights:  61%|██████    | 472/771 [00:13<00:04, 70.56it/s]Loading weights:  62%|██████▏   | 480/771 [00:13<00:04, 71.93it/s]Loading weights:  63%|██████▎   | 488/771 [00:13<00:04, 67.90it/s]Loading weights:  64%|██████▍   | 496/771 [00:13<00:04, 68.48it/s]Loading weights:  66%|██████▌   | 508/771 [00:13<00:03, 72.86it/s]Loading weights:  67%|██████▋   | 516/771 [00:14<00:03, 68.91it/s]Loading weights:  68%|██████▊   | 523/771 [00:14<00:04, 60.40it/s]Loading weights:  69%|██████▉   | 532/771 [00:14<00:03, 63.32it/s]Loading weights:  71%|███████   | 544/771 [00:14<00:03, 71.16it/s]Loading weights:  72%|███████▏  | 552/771 [00:14<00:03, 64.22it/s]Loading weights:  73%|███████▎  | 559/771 [00:14<00:03, 56.96it/s]Loading weights:  74%|███████▍  | 569/771 [00:14<00:03, 62.31it/s]Loading weights:  75%|███████▌  | 580/771 [00:15<00:02, 72.75it/s]Loading weights:  76%|███████▋  | 588/771 [00:15<00:02, 72.96it/s]Loading weights:  77%|███████▋  | 596/771 [00:15<00:02, 67.01it/s]Loading weights:  78%|███████▊  | 605/771 [00:15<00:02, 69.69it/s]Loading weights:  80%|███████▉  | 616/771 [00:15<00:02, 71.75it/s]Loading weights:  81%|████████  | 624/771 [00:15<00:02, 64.92it/s]Loading weights:  82%|████████▏ | 631/771 [00:15<00:02, 55.79it/s]Loading weights:  83%|████████▎ | 641/771 [00:16<00:02, 58.48it/s]Loading weights:  85%|████████▍ | 652/771 [00:16<00:01, 62.23it/s]Loading weights:  85%|████████▌ | 659/771 [00:16<00:01, 60.01it/s]Loading weights:  86%|████████▋ | 666/771 [00:16<00:02, 49.99it/s]Loading weights:  88%|████████▊ | 677/771 [00:16<00:01, 57.09it/s]Loading weights:  89%|████████▉ | 688/771 [00:16<00:01, 62.95it/s]Loading weights:  90%|█████████ | 695/771 [00:17<00:01, 59.40it/s]Loading weights:  91%|█████████ | 702/771 [00:17<00:01, 51.65it/s]Loading weights:  92%|█████████▏| 713/771 [00:17<00:00, 59.03it/s]Loading weights:  94%|█████████▍| 724/771 [00:17<00:00, 63.35it/s]Loading weights:  95%|█████████▍| 731/771 [00:17<00:00, 58.56it/s]Loading weights:  96%|█████████▌| 737/771 [00:17<00:00, 54.69it/s]Loading weights:  97%|█████████▋| 748/771 [00:17<00:00, 53.95it/s]Loading weights:  99%|█████████▊| 760/771 [00:18<00:00, 55.03it/s]Loading weights: 100%|██████████| 771/771 [00:18<00:00, 42.24it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9398.02it/s]
+cihaz: cuda (bfloat16)   model: Qwen2.5-32B   gömme (CPU): intfloat/multilingual-e5-small   bütçe: 25%   soru seti: yeni   Porter kökü: var
+  conv-26: 16925 token, 419 mesaj, 40 soru (37 bilgilendirici), 517 sn
+  conv-30: 12879 token, 369 mesaj, 40 soru (36 bilgilendirici), 476 sn
+  conv-41: 24552 token, 663 mesaj, 40 soru (36 bilgilendirici), 651 sn
+  conv-42: 21349 token, 629 mesaj, 40 soru (31 bilgilendirici), 655 sn
+  conv-43: 24553 token, 680 mesaj, 40 soru (32 bilgilendirici), 716 sn
+  conv-44: 24069 token, 675 mesaj, 40 soru (30 bilgilendirici), 665 sn
+  conv-47: 22552 token, 689 mesaj, 40 soru (36 bilgilendirici), 695 sn
+  conv-48: 22424 token, 681 mesaj, 40 soru (32 bilgilendirici), 658 sn
+  conv-49: 18159 token, 509 mesaj, 40 soru (35 bilgilendirici), 574 sn
+  conv-50: 22992 token, 568 mesaj, 40 soru (31 bilgilendirici), 653 sn
+Tepe VRAM: 67.80 GB
+
+===== TÜM SORULAR (400 soru) =====
+(f1/icerir: büyük daha iyi; kayıp: küçük daha iyi, tam = 0)
+                  f1  icerir  kayip  ortanca  iskalama  isabet  token_getirilen  token_gorulen
+kosul                                                                                         
+tam            0.371   0.340  0.000    0.000     0.000   0.000            0.000      21045.400
+hafizasiz      0.103   0.075  9.196    6.619     0.698   0.000            0.000         36.100
+streaming      0.200   0.160  5.774    2.384     0.472   0.000            0.000       5285.400
+vram_sas       0.253   0.172  4.112    1.214     0.425   0.000            0.000       5582.800
+en_iyi_04      0.357   0.338  0.469    0.044     0.070   0.758          525.415       6108.215
+kontrol_kahin  0.390   0.360 -0.109   -0.122     0.065   1.000           49.852       5632.652
+
+Soru türüne göre F1 [kat1 çok kanıtlı, kat2 zaman, kat3 açık uçlu, kat4 tek kanıtlı]
+kosul    tam  hafizasiz  streaming  vram_sas  en_iyi_04  kontrol_kahin
+tur                                                                   
+kat1   0.345      0.145      0.218     0.317      0.280          0.356
+kat2   0.121      0.028      0.040     0.177      0.175          0.181
+kat3   0.166      0.155      0.262     0.197      0.192          0.204
+kat4   0.503      0.114      0.251     0.270      0.473          0.507
+
+tam koşuluna göre fark, eşleştirilmiş bootstrap %95 GA (F1: pozitif = daha iyi; kayıp: pozitif = daha iyi)
+  hafizasiz        F1 -0.268 [-0.297, -0.239]   kayıp -9.196 [-10.166, -8.272]
+  streaming        F1 -0.171 [-0.201, -0.142]   kayıp -5.774 [-6.639, -4.968]
+  vram_sas         F1 -0.117 [-0.148, -0.087]   kayıp -4.112 [-4.778, -3.451]
+  en_iyi_04        F1 -0.014 [-0.034, +0.006]   kayıp -0.469 [-0.830, -0.141]
+  kontrol_kahin    F1 +0.020 [-0.002, +0.041]   kayıp +0.109 [-0.177, +0.362]
+
+en_iyi_04 koşuluna göre fark, eşleştirilmiş bootstrap %95 GA (F1: pozitif = daha iyi; kayıp: pozitif = daha iyi)
+  tam              F1 +0.014 [-0.006, +0.033]   kayıp +0.469 [+0.143, +0.827]
+  hafizasiz        F1 -0.254 [-0.284, -0.225]   kayıp -8.726 [-9.643, -7.849]
+  streaming        F1 -0.157 [-0.189, -0.126]   kayıp -5.304 [-6.143, -4.484]
+  vram_sas         F1 -0.104 [-0.132, -0.075]   kayıp -3.643 [-4.294, -3.040]
+  kontrol_kahin    F1 +0.034 [+0.014, +0.054]   kayıp +0.578 [+0.179, +0.992]
+
+===== BİLGİLENDİRİCİ SORULAR (336 soru) =====
+(f1/icerir: büyük daha iyi; kayıp: küçük daha iyi, tam = 0)
+                  f1  icerir   kayip  ortanca  iskalama  isabet  token_getirilen  token_gorulen
+kosul                                                                                          
+tam            0.403   0.360   0.000    0.000     0.000   0.000            0.000      20896.080
+hafizasiz      0.090   0.045  11.108    8.420     0.830   0.000            0.000         36.107
+streaming      0.205   0.146   6.927    3.943     0.557   0.000            0.000       5248.812
+vram_sas       0.270   0.173   4.940    2.696     0.488   0.000            0.000       5544.405
+en_iyi_04      0.387   0.357   0.647    0.059     0.083   0.791          516.619       6061.024
+kontrol_kahin  0.429   0.381   0.008   -0.086     0.074   1.000           46.595       5591.000
+
+Soru türüne göre F1 [kat1 çok kanıtlı, kat2 zaman, kat3 açık uçlu, kat4 tek kanıtlı]
+kosul    tam  hafizasiz  streaming  vram_sas  en_iyi_04  kontrol_kahin
+tur                                                                   
+kat1   0.330      0.094      0.198     0.321      0.273          0.361
+kat2   0.136      0.017      0.039     0.202      0.201          0.209
+kat3   0.224      0.094      0.313     0.204      0.207          0.207
+kat4   0.528      0.114      0.262     0.284      0.494          0.539
+
+tam koşuluna göre fark, eşleştirilmiş bootstrap %95 GA (F1: pozitif = daha iyi; kayıp: pozitif = daha iyi)
+  hafizasiz        F1 -0.313 [-0.345, -0.282]   kayıp -11.108 [-12.157, -10.121]
+  streaming        F1 -0.198 [-0.230, -0.165]   kayıp -6.927 [-7.894, -6.008]
+  vram_sas         F1 -0.133 [-0.169, -0.098]   kayıp -4.940 [-5.732, -4.167]
+  en_iyi_04        F1 -0.016 [-0.038, +0.006]   kayıp -0.647 [-1.069, -0.264]
+  kontrol_kahin    F1 +0.027 [+0.002, +0.051]   kayıp -0.008 [-0.339, +0.290]
+
+en_iyi_04 koşuluna göre fark, eşleştirilmiş bootstrap %95 GA (F1: pozitif = daha iyi; kayıp: pozitif = daha iyi)
+  tam              F1 +0.016 [-0.007, +0.038]   kayıp +0.647 [+0.290, +1.057]
+  hafizasiz        F1 -0.298 [-0.330, -0.265]   kayıp -10.462 [-11.494, -9.492]
+  streaming        F1 -0.182 [-0.217, -0.148]   kayıp -6.280 [-7.234, -5.378]
+  vram_sas         F1 -0.117 [-0.149, -0.083]   kayıp -4.293 [-5.045, -3.567]
+  kontrol_kahin    F1 +0.042 [+0.021, +0.065]   kayıp +0.639 [+0.181, +1.141]
+
+Süreler (ortanca, ms) — UYARI: 2b'ye kadar güvenilir sayılmaz:
+  arsiv_kurma_sohbet_basi   :    6625.1
+  arama_soru_basi           :      17.9
+  uretim_soru_kosul         :    2158.4
+
+Tepe VRAM: 67.80 GB (tam önbellek dahil; benzetim)
+
+CSV: sonuclar/csv/f1_locomo_Qwen2.5-32B_kisa_20261115_1031.csv
+     sonuclar/csv/f1_ornekler_Qwen2.5-32B_kisa_20261115_1031.csv

@@ -1,0 +1,41 @@
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 7354.81it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7570.74it/s]
+cihaz: cuda (bfloat16)   model: Qwen2.5-7B_18GB_tavan1000MB   bütçe: 25%   psutil: var
+VRAM sınırı: 18.0 GB (kartın tamamı 39.5 GB)
+GPU: NVIDIA A100-PCIE-40GB, toplam 39.49 GB
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (210454 > 131072). Running this sequence through the model will result in indexing errors
+
+BÖLÜM B: birleşik sohbet 210454 token, 5882 mesaj; kontrol noktaları [20000, 40000, 60000, 80000, 100000, 120000, 140000, 160000, 180000, 200000]; 10 soru (conv-26, en eski)
+  arşiv kuruldu: 5634 mesaj, 84 sn
+  tam    20000 token: VRAM 15.57 GB (tepe 15.98), F1 0.109
+  tam    40000 token: VRAM 16.46 GB (tepe 17.15), F1 0.104
+  tam  ÇÖKTÜ: 50240 token okunmuşken bellek yetmedi (hedef nokta 60000)
+  bizim   20000 token: VRAM 14.67 GB (tepe 15.08), KV VRAM 290 MB, RAM'de 14693 token, F1 0.102
+  bizim   40000 token: VRAM 14.89 GB (tepe 15.30), KV VRAM 580 MB, RAM'de 29392 token, F1 0.113
+  bizim   60000 token: VRAM 15.33 GB (tepe 15.55), KV VRAM 871 MB, RAM'de 44082 token, F1 0.048
+  bizim   80000 token: VRAM 15.33 GB (tepe 15.75), KV VRAM 1000 MB, RAM'de 61715 token, F1 0.083
+  bizim  100000 token: VRAM 15.33 GB (tepe 15.75), KV VRAM 1000 MB, RAM'de 81715 token, F1 0.058
+  bizim  120000 token: VRAM 15.33 GB (tepe 15.75), KV VRAM 1000 MB, RAM'de 101715 token, F1 0.065
+  bizim  140000 token: VRAM 15.33 GB (tepe 15.75), KV VRAM 1000 MB, RAM'de 121715 token, F1 0.086
+  bizim  160000 token: VRAM 15.33 GB (tepe 15.75), KV VRAM 1000 MB, RAM'de 141715 token, F1 0.074
+  bizim  180000 token: VRAM 15.33 GB (tepe 15.75), KV VRAM 1000 MB, RAM'de 161715 token, F1 0.026
+  bizim  200000 token: VRAM 15.33 GB (tepe 15.75), KV VRAM 1000 MB, RAM'de 181715 token, F1 0.022
+
+===== BÖLÜM B: bellek duvarı =====
+                  f1    logp  isabet  tok_sn  kopya_ms  vram_gb  tepe_vram_gb  kv_vram_mb  kv_ram_mb  ram_gb  okuma_sn
+mod   uzunluk                                                                                                         
+bizim 20000    0.102 -18.850   0.944  39.123    18.723   14.666        15.085     290.227    803.523   3.449     5.007
+      40000    0.113 -18.675   0.944  38.103    17.024   14.885        15.304     580.125   1607.375   4.506    16.565
+      60000    0.048 -20.194   0.944  37.374    18.628   15.106        15.554     870.516   2410.734   5.564    30.532
+      80000    0.083 -21.073   0.944  36.335    25.285   15.327        15.746     999.961   3375.039   6.627    46.092
+      100000   0.058 -21.439   0.944  35.580    22.376   15.327        15.746     999.961   4468.789   7.696    62.210
+      120000   0.065 -21.112   0.944  39.859    22.946   15.327        15.746     999.961   5562.539   8.762    79.838
+      140000   0.086 -21.872   0.944  39.174    32.352   15.327        15.746     999.961   6656.289   9.827    97.716
+      160000   0.074 -22.437   0.944  39.957    18.486   15.327        15.746     999.961   7750.039  10.895   117.008
+      180000   0.026 -27.552   0.944  43.734    31.860   15.327        15.746     999.961   8843.789  11.960   138.049
+      200000   0.022 -31.141   0.944  43.588    25.036   15.327        15.746     999.961   9937.539  13.033   160.111
+tam   20000    0.109 -18.787     NaN  38.822       NaN   15.566        15.985    1093.750      0.000   2.256     6.215
+      40000    0.104 -19.069     NaN  30.785       NaN   16.457        17.154    2187.500      0.000   2.388    21.732
+
+Tam bağlam 50240 token'da ÇÖKTÜ (18 GB sınırına sığmadı).
+CSV: sonuclar/csv/fiziksel_B_Qwen2.5-7B_18GB_tavan1000MB_20261218_2022.csv
